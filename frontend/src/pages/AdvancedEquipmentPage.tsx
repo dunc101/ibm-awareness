@@ -115,6 +115,27 @@ export default function AdvancedEquipmentPage() {
       </div>
 
       <div className="card">
+        <h2>Lift Chairs (Lounge Chairs)</h2>
+        <p>
+          A lift chair is a recliner that tilts forward to help you stand up. For IBM patients
+          with weak quadriceps who can no longer push up from a seated position, a lift chair
+          means independence — you can get up from your chair without waiting for a caregiver.
+        </p>
+        <ul>
+          <li><strong>Golden Technologies</strong> is a leading manufacturer — their straight-lift models are reliable and widely available</li>
+          <li><strong>Tall sizes available:</strong> If you're over 6', Golden and other manufacturers offer tall sizes with higher seat heights and longer footrests</li>
+          <li><strong>Types:</strong> Two-position, three-position, infinite position (lay-flat), and zero-gravity</li>
+          <li><strong>Cost:</strong> $700–$3,000+ depending on features</li>
+          <li><strong>Insurance:</strong> Medicare covers lift chairs as DME when prescribed by a physician — they pay for the lift mechanism (not the recliner portion)</li>
+        </ul>
+        <div className="info-box info">
+          <strong>Try before you buy</strong>
+          Visit a local medical equipment store to try different models. Seat height, firmness,
+          and lift speed vary between brands. What's comfortable for one person may not work for another.
+        </div>
+      </div>
+
+      <div className="card">
         <h2>Braces and Splints</h2>
         <ul>
           <li><strong>Ankle-foot orthoses (AFOs):</strong> For foot drop</li>

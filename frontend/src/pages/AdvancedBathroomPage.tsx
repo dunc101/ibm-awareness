@@ -428,6 +428,15 @@ export default function AdvancedBathroomPage() {
           necessity. Most bidet seats are HSA/FSA eligible.
         </div>
 
+        <div className="info-box info">
+          <strong>Bidets on lift chairs and raised toilet seats</strong>
+          Many IBM patients use a hydraulic lift seat or raised toilet seat. Standard bidet seats
+          can often be installed on these, but measure carefully — the bidet seat adds height and
+          may affect the lift mechanism. Some lift chair manufacturers offer compatible bidet
+          attachments. If your lift seat has a built-in bidet, even better — it's one of the most
+          important combinations for maintaining independence.
+        </div>
+
         <h3>Built-in Bidet Toilet Seats (Home Use)</h3>
         <p>
           These replace your existing toilet seat. Connect to your water supply. The patient
@@ -641,10 +650,18 @@ export default function AdvancedBathroomPage() {
 
         <h3>Strongly Recommended</h3>
         <ul>
-          <li><strong>Roll-in shower:</strong> Curbless entry for wheelchair access — $1,000-5,000 to install</li>
+          <li><strong>Roll-in shower:</strong> Curbless entry for wheelchair access — $1,000-5,000 to install. Make it large enough for a caregiver to step inside and assist with bathing — a cramped shower makes caregiving dangerous</li>
           <li><strong>Ceiling track lift:</strong> Motorized lift on ceiling-mounted track — $3,000-8,000 installed, but eliminates caregiver lifting entirely</li>
           <li><strong>Widened doorway:</strong> Minimum 32" clearance — $200-1,000 per door</li>
           <li><strong>Anti-scald valves:</strong> Prevents burns — $30-100</li>
+        </ul>
+
+        <h3>Shower Equipment</h3>
+        <ul>
+          <li><strong>Hydraulic lift toilet seat:</strong> Raises the person hydraulically to aid with safer transfers on and off the toilet — eliminates the dangerous height mismatch between wheelchair and standard toilet</li>
+          <li><strong>Quality shower chair:</strong> A good shower chair with proper back support and drainage is critical — cheap chairs are unstable and dangerous on wet surfaces</li>
+          <li><strong>Adjustable showerhead:</strong> A handheld showerhead on an adjustable mount lets you direct water exactly where needed while seated</li>
+          <li><strong>Extended shower wand / scrubber:</strong> An extended reach scrubber or shower wand allows cleaning delicate areas without straining or reaching — essential for patients who cannot bend or twist in the shower chair</li>
         </ul>
       </div>
 

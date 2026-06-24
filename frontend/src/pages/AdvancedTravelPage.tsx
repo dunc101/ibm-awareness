@@ -88,6 +88,29 @@ export default function AdvancedTravelPage() {
       </div>
 
       <div className="card">
+        <h2>Mobility Vans</h2>
+        <p>
+          A wheelchair-accessible van is essential for getting around. Companies like{' '}
+          <a href="https://www.mobilityworks.com" target="_blank" rel="noopener noreferrer">
+            Mobility Works
+          </a>{' '}
+          specialize in converting vans for wheelchair users.
+        </p>
+        <h3>Key Considerations</h3>
+        <ul>
+          <li><strong>Door opening height:</strong> Measure carefully — taller patients need a higher door opening (60"+) to avoid hitting their head when entering. Standard conversions may not provide enough clearance.</li>
+          <li><strong>Easy Lock system:</strong> Consider installing an Easy Lock docking device on the van floor. It automatically locks the wheelchair in place when you drive over it — hands-free, no straps needed. Much safer and easier than traditional tie-down straps.</li>
+          <li><strong>Ramp vs. lift:</strong> Ramps are simpler and more reliable; lifts have more moving parts that can fail</li>
+          <li><strong>Drive-from-wheelchair:</strong> Some conversions allow driving from the wheelchair — ask about this if caregiver driving isn't an option</li>
+        </ul>
+        <div className="info-box info">
+          <strong>Insurance coverage</strong>
+          Medicare does not cover van conversions, but some state vocational rehabilitation
+          programs and VA benefits may help. Many conversion companies offer financing.
+        </div>
+      </div>
+
+      <div className="card">
         <h2>General Travel Tips</h2>
         <ul>
           <li>Plan extra time for all transfers and security</li>
