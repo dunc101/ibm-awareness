@@ -129,8 +129,8 @@ export default function ResourcesPage() {
       <div className="card">
         <h2>Support Groups</h2>
         <ul>
-          <li><a href="https://myositis.org/patient-support/support-groups/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', fontWeight: 500 }}>TMA Support Groups</a> — In-person and virtual groups organized by region and interest</li>
-          <li><a href="https://myositis.org/patient-support/support-groups/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', fontWeight: 500 }}>TMA Affinity Groups</a> — Men Managing Myositis, Young Adults, Caregivers</li>
+          <li><a href="https://myositis.org/patient-support/support-groups/find-support-group/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', fontWeight: 500 }}>TMA Support Groups</a> — In-person and virtual groups organized by region and interest</li>
+          <li><a href="https://myositis.org/patient-support/support-groups/tmas-affinity-groups/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', fontWeight: 500 }}>TMA Affinity Groups</a> — Men Managing Myositis, Young Adults, Caregivers</li>
           <li><a href="https://myositis.org/patient-support/community-forum/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', fontWeight: 500 }}>TMA Community Forum</a> — Password-protected online discussion board</li>
           <li><a href="https://myositis.org/about-tma/myocon/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', fontWeight: 500 }}>MyoCon</a> — TMA's annual global myositis patient conference</li>
           <li><a href="https://www.facebook.com/groups/MyositisSupportandUnderstanding/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', fontWeight: 500 }}>MSU IBM Support Group</a> — One of the oldest Facebook groups for IBM patients and caregivers</li>
@@ -175,8 +175,8 @@ export default function ResourcesPage() {
         <div className="info-box info" style={{ marginTop: 16 }}>
           <strong>Recommended Reading</strong>
           <ul style={{ marginTop: 8, marginBottom: 0 }}>
-            <li><strong>"Inclusion Body Myositis: A Guide for Patients"</strong> by William Tillier, M.Sc. — Foreword by Dr. Steven A. Greenberg. A comprehensive patient guide covering diagnosis, management, and living with IBM. Available through ibmmyositis.com</li>
-            <li><strong>"Rolling Back"</strong> by Mike Shirk (2014) — A personal account of living with IBM. Mike has since passed away, but his words continue to educate and inspire the IBM community.</li>
+            <li><a href="https://www.amazon.com/Inclusion-Body-Myositis-Guide-Patients/dp/1778113818" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', fontWeight: 500 }}>"Inclusion Body Myositis: A Guide for Patients"</a> by William Tillier, M.Sc. — Foreword by Dr. Steven A. Greenberg. A comprehensive patient guide covering diagnosis, management, and living with IBM.</li>
+            <li><a href="https://www.amazon.com/Rolling-Back-Through-Life-Disabled/dp/1495389820" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', fontWeight: 500 }}>"Rolling Back: Through a Life Disabled"</a> by Mike Shirk (2014) — A personal account of living with IBM. Mike has since passed away, but his words continue to educate and inspire the IBM community.</li>
           </ul>
         </div>
       </div>
