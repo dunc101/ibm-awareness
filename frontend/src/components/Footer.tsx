@@ -17,6 +17,7 @@ export default function Footer() {
           <h3>Quick Links</h3>
           <ul className="footer-links">
             <li><a href="https://myositis.org" target="_blank" rel="noopener noreferrer">The Myositis Association</a></li>
+            <li><a href="https://understandingmyositis.org" target="_blank" rel="noopener noreferrer">Myositis Support & Understanding</a></li>
             <li><a href="https://www.ninds.nih.gov/health-information/disorders/inclusion-body-myositis" target="_blank" rel="noopener noreferrer">NINDS - IBM</a></li>
             <li><a href="https://clinicaltrials.gov" target="_blank" rel="noopener noreferrer">Clinical Trials</a></li>
             <li><a href="https://www.mda.org" target="_blank" rel="noopener noreferrer">MDA</a></li>

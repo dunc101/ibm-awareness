@@ -245,6 +245,24 @@ export default function HomeModsPage() {
         <div className="tip-item">
           <div className="tip-icon">🍳</div>
           <div className="tip-content">
+            <h4>Under-Cabinet Sink Modification for Wheelchair Access — ~$200-800</h4>
+            <p>
+              Cut out the cabinet under the sink so a wheelchair can pull right up to use it.
+              This allows the patient to brush their teeth, wash hands, and access the sink
+              from a seated position. The modification removes the base cabinet and plumbing
+              access panel, leaving open knee space. A plumber may need to reroute pipes higher
+              or to the back wall. This is one of the most impactful kitchen or bathroom
+              modifications for wheelchair users.
+            </p>
+            <img src="/sink.cabinet.adaptations.jpg" alt="Under-cabinet sink modification showing open knee space for wheelchair access" style={{ width: '100%', maxHeight: 400, objectFit: 'cover', borderRadius: 8, marginTop: 12 }} />
+            <p style={{ marginTop: 8, fontSize: '0.82rem', color: 'var(--text-tertiary)' }}>
+              Example: Actual under-cabinet sink modification for wheelchair accessibility
+            </p>
+          </div>
+        </div>
+        <div className="tip-item">
+          <div className="tip-icon">🍳</div>
+          <div className="tip-content">
             <h4>Pull-Out Shelving — ~$30-100 per shelf</h4>
             <p>
               Slide-out shelves in lower cabinets eliminate the need to reach into dark cabinets.

@@ -63,6 +63,9 @@ export default function TipsGeneralPage() {
           <li><strong>TMA Affinity Groups:</strong> Men Managing Myositis, Young Adults, Caregivers</li>
           <li><strong>TMA Community Forum:</strong> Password-protected online discussion board</li>
           <li><strong>MyoCon:</strong> TMA's annual global myositis patient conference</li>
+          <li><strong>MSU IBM Support Group:</strong> One of the oldest Facebook groups for IBM patients and caregivers</li>
+          <li><strong>MSU Monthly Zoom Support:</strong> Monthly virtual support sessions for myositis patients</li>
+          <li><strong>Myositis Warriors:</strong> Facebook community for myositis patients</li>
           <li><strong>Facebook groups:</strong> Search "Inclusion Body Myositis" on Facebook</li>
           <li><strong>International groups:</strong> TMA lists groups in Canada, Australia, New Zealand, Europe, and Asia</li>
         </ul>
