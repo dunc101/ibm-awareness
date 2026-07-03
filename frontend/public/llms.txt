@@ -1,0 +1,48 @@
+# IBM Awareness — Inclusion Body Myositis Resources
+
+> Comprehensive patient and caregiver guide to Inclusion Body Myositis (IBM): types, stages, symptoms, diagnosis, daily living tips, equipment recommendations, travel guidance, home modifications, and financial resources.
+
+## About
+IBM Awareness is an independent resource for people living with Inclusion Body Myositis, their caregivers, and medical professionals. We cover practical, real-world guidance that medical sites often miss — equipment buying guides, adaptive strategies, disability benefits, and daily living tips.
+
+## Key Pages
+
+### Overview
+- [Home](https://ibm-awareness.org/) — IBM overview, FAQ, and quick navigation
+- [Types of IBM](https://ibm-awareness.org/types) — Sporadic, familial, and hereditary IBM explained
+- [Stages of IBM](https://ibm-awareness.org/stages) — Early, middle, and advanced stage breakdown
+- [Just Diagnosed](https://ibm-awareness.org/just-diagnosed) — First steps after an IBM diagnosis
+
+### Daily Living Tips
+- [Early Stage Tips](https://ibm-awareness.org/tips/early) — Exercise, energy conservation, specialist directories
+- [Middle Stage Tips](https://ibm-awareness.org/tips/middle) — Adaptive strategies, home setup, driving
+- [Advanced Stage Tips](https://ibm-awareness.org/tips/advanced) — Wheelchair use, communication, end-of-life planning
+- [General Tips](https://ibm-awareness.org/tips/general) — Insurance, disability benefits, support groups
+
+### Equipment and Home
+- [Bathroom & Toileting](https://ibm-awareness.org/advanced/bathroom) — Patient lifts, bidets, commodes, grab bars, and product recommendations with prices
+- [Equipment Guide](https://ibm-awareness.org/advanced/equipment) — Wheelchairs, power chairs, standing frames, ventilators, feeding tubes
+- [Home Modifications](https://ibm-awareness.org/home-modifications) — Ramps, doorways, stairlifts, smart home devices, kitchen adaptations
+- [Adaptive Clothing](https://ibm-awareness.org/adaptive-clothing) — Magnetic buttons, Velcro closures, easy-on footwear
+- [Travel Tips](https://ibm-awareness.org/advanced/travel) — Portable equipment, airline policies, hotel accessibility
+- [Caregiving](https://ibm-awareness.org/advanced/caregiving) — Caregiver support, transfer techniques, safety
+
+### Blog
+- [Blog](https://ibm-awareness.org/blog) — Latest IBM research, product reviews, and patient stories
+- [New IBM Research Model](https://ibm-awareness.org/blog/new-model-understanding-ibm-research) — Dr. Lloyd's cell model and CAR T-cell therapy trial results (July 2026)
+- [IBM Is Not Just Aging](https://ibm-awareness.org/blog/ibm-not-just-aging) — Why "it's just aging" is the wrong diagnosis
+- [Exercise and IBM](https://ibm-awareness.org/blog/exercise-with-ibm) — Why movement matters and what's safe
+- [Travelling with IBM Equipment](https://ibm-awareness.org/blog/travelling-with-ibm-equipment) — How to pack and fly with a patient lift
+- [Bidets for IBM Patients](https://ibm-awareness.org/blog/bidets-for-ibm-patients) — Why every IBM patient should own one, with product picks
+- [Disability Benefits](https://ibm-awareness.org/blog/disability-benefits-ibm) — How to apply for SSDI with IBM
+
+### Resources
+- [Resources](https://ibm-awareness.org/resources) — Links to TMA, Cure IBM, clinical trials, and specialist directories
+
+## Facts About IBM
+- IBM is the most common acquired muscle disease in adults over 50
+- Approximately 20,000 people in the United States have IBM
+- Average diagnostic delay is 5-10 years from symptom onset
+- IBM affects both proximal muscles (thighs, making stairs difficult) and distal muscles (forearms, hands, affecting grip)
+- Exercise is the only current treatment recommendation
+- IBM is listed under Section 11.15 in the SSA Blue Book for disability benefits
