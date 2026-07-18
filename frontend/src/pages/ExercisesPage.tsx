@@ -261,11 +261,12 @@ export default function ExercisesPage() {
       <div className="card">
         <h2>Resources</h2>
         <ul>
-          <li><strong>TMA IBM Home Exercise Program</strong> — myositis.org — Free 16-week structured program</li>
-          <li><strong>TMA Exercise for IBM Patients New to Exercise</strong> — myositis.org — Beginner-friendly guide</li>
-          <li><strong>Johns Hopkins Myositis Center</strong> — hopkinsmyositis.org — Exercise guidance and specialist care</li>
-          <li><strong>Cure IBM</strong> — cureibm.org — Exercise and physical therapy information</li>
-          <li><strong>Find a Myositis PT</strong> — myositis.org Find a Doctor directory</li>
+          <li><a href="https://www.myositis.org/wp-content/uploads/2026/04/IBM-home-exercise-program.pdf"><strong>TMA IBM Home Exercise Program</strong></a> — Free 16-week structured program (PDF download)</li>
+          <li><a href="https://www.myositis.org/about-myositis/treatment-disease-management/exercise-physical-therapy/"><strong>TMA Exercise and Physical Therapy Guide</strong></a> — Complete exercise guidance with videos and presentations</li>
+          <li><a href="https://www.myositis.org/patient-support/find-physical-therapist/"><strong>Find a Myositis Physical Therapist</strong></a> — TMA directory of PTs experienced with myositis</li>
+          <li><a href="https://www.hopkinsmyositis.org/myositis/inclusion-body-myositis/"><strong>Johns Hopkins Myositis Center — IBM</strong></a> — Exercise guidance, specialist care, and education videos</li>
+          <li><a href="https://cureibm.org/treatment/exercise/"><strong>Cure IBM — Exercise and Physical Therapy</strong></a> — Detailed exercise guide with obstacles, recommendations, and stretching</li>
+          <li><a href="https://www.myositis.org/patient-support/find-doctor/"><strong>Find a Myositis Doctor</strong></a> — TMA directory of myositis specialists</li>
         </ul>
       </div>
     </>

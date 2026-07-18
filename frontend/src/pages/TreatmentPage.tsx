@@ -235,11 +235,12 @@ export default function TreatmentPage() {
       <div className="card">
         <h2>Sources</h2>
         <ul>
-          <li>NINDS — Inclusion Body Myositis (ninds.nih.gov)</li>
-          <li>Cleveland Clinic — IBM Symptoms & Treatment (my.clevelandclinic.org)</li>
-          <li>Johns Hopkins Myositis Center (hopkinsmyositis.org)</li>
-          <li>The Myositis Association — Potential Drug Treatments (myositis.org)</li>
-          <li>ClinicalTrials.gov — Search "inclusion body myositis"</li>
+          <li><a href="https://www.ninds.nih.gov/health-information/disorders/inclusion-body-myositis">NINDS — Inclusion Body Myositis</a></li>
+          <li><a href="https://my.clevelandclinic.org/health/diseases/15700-inclusion-body-myositis">Cleveland Clinic — IBM Symptoms & Treatment</a></li>
+          <li><a href="https://www.hopkinsmyositis.org/myositis/inclusion-body-myositis/">Johns Hopkins Myositis Center — IBM</a></li>
+          <li><a href="https://www.myositis.org/about-myositis/treatment-disease-management/exercise-physical-therapy/">The Myositis Association — Exercise and Physical Therapy</a></li>
+          <li><a href="https://www.myositis.org/research/clinical-trials/">The Myositis Association — Clinical Trials</a></li>
+          <li><a href="https://clinicaltrials.gov/search?cond=Inclusion+Body+Myositis">ClinicalTrials.gov — IBM Clinical Trials</a></li>
         </ul>
       </div>
     </>
