@@ -11,3 +11,13 @@ Thumbs.db
 
 # Local Netlify folder
 .netlify
+
+# Playwright
+.playwright-mcp/
+
+# MiMoCode
+.mimocode/
+
+# Temp files
+*.tmp
+*.bak
