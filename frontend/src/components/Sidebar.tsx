@@ -13,6 +13,8 @@ const sections = [
       { to: '/', label: 'Overview' },
       { to: '/types', label: 'Types of IBM' },
       { to: '/stages', label: 'Disease Stages' },
+      { to: '/treatment', label: 'Treatment' },
+      { to: '/exercises', label: 'Exercises' },
     ],
   },
   {

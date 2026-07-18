@@ -358,6 +358,53 @@ Results:
 
 ---
 
+## Treatment Options for IBM
+
+There is no FDA-approved treatment that stops or reverses IBM. Current management focuses on maintaining function through physical therapy and exercise, managing symptoms like dysphagia (difficulty swallowing), and using adaptive equipment.
+
+### What Works
+- **Exercise and Physical Therapy** — The only proven intervention. Walking, aquatic therapy, light resistance training, and balance training are all recommended. Muscles begin losing strength within 24-48 hours of inactivity.
+- **IVIg (Intravenous Immunoglobulin)** — Some studies suggest modest, temporary benefit in a subset of patients. Benefits are generally short-lived and the treatment is expensive ($5,000-10,000 per infusion).
+- **Dysphagia Management** — A speech-language pathologist can evaluate swallowing function and recommend dietary modifications or exercises. Aspiration pneumonia is the leading cause of death in myositis patients.
+- **Adaptive Equipment** — Patient lifts, bidets, wheelchair modifications, and home modifications maintain independence as weakness progresses.
+- **Fall Prevention** — IBM patients have 2.5x higher fall risk. Grab bars, non-slip flooring, balance training, and bone density monitoring are essential.
+
+### What Does NOT Work
+- **Corticosteroids (prednisone)** — Effective for polymyositis and dermatomyositis but ineffective for IBM. Long-term use causes serious side effects.
+- **Methotrexate, Azathioprine, Mycophenolate** — Immunosuppressive drugs effective for other conditions but not demonstrated to benefit IBM.
+
+### Active Clinical Trials
+- **Rapamycin (Sirolimus)** — mTOR inhibitor being studied for reducing protein aggregation
+- **BCG Vaccine** — Yale clinical trial examining immune-modulating properties
+- **CAR T-Cell Therapy** — RESET-Myositis trial showed mixed results; IBM-specific trials needed
+- **Anti-Amyloid Therapies** — Investigating whether Alzheimer's drugs could help IBM's amyloid-beta aggregation
+
+---
+
+## Exercise and IBM
+
+Exercise is currently the only treatment recommendation for IBM. Research confirms exercise is safe and does not accelerate disease progression.
+
+### Safe Exercise Types
+- **Walking** — The simplest, most accessible exercise. Walk at your own pace with no target speed or distance.
+- **Aquatic Therapy** — Water supports body weight, reducing strain on weak muscles. Pool temperatures of 83-88°F are ideal.
+- **Light Resistance Training** — Resistance bands and very light weights (1-3 lbs). Focus on slow, controlled movements.
+- **Balance Training** — Critical for fall prevention. Practice standing on one foot, walking heel-to-toe, and weight shifting.
+- **Hand and Finger Exercises** — Squeeze a soft ball or putty, practice picking up small objects, finger extension exercises.
+- **Stretching** — Gentle stretching prevents contractures. Hold each stretch for 20-30 seconds.
+
+### The TMA IBM Home Exercise Program
+The Myositis Association has developed a structured 16-week home exercise program:
+- Weeks 1-4: Foundation phase — gentle exercises to establish a routine
+- Weeks 5-8: Building phase — gradually increasing intensity
+- Weeks 9-12: Strengthening phase — more challenging exercises
+- Weeks 13-16: Maintenance phase — sustaining gains
+
+### Warning Signs
+Stop exercising if muscle soreness lasts more than 60 minutes, you experience new weakness, or sharp pain. During flares, reduce to gentle walking and range-of-motion exercises.
+
+---
+
 ## Frequently Asked Questions
 
 Q: What is inclusion body myositis?

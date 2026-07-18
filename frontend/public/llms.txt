@@ -12,6 +12,8 @@ IBM Awareness is an independent resource for people living with Inclusion Body M
 - [Types of IBM](https://ibm-awareness.org/types) — Sporadic, familial, and hereditary IBM explained
 - [Stages of IBM](https://ibm-awareness.org/stages) — Early, middle, and advanced stage breakdown
 - [Just Diagnosed](https://ibm-awareness.org/just-diagnosed) — First steps after an IBM diagnosis
+- [Treatment](https://ibm-awareness.org/treatment) — Current treatment options, clinical trials, IVIg, and what works for IBM
+- [Exercises](https://ibm-awareness.org/exercises) — Safe exercise programs, walking, aquatic therapy, resistance training, and the TMA home program
 
 ### Daily Living Tips
 - [Early Stage Tips](https://ibm-awareness.org/tips/early) — Exercise, energy conservation, specialist directories

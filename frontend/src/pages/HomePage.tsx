@@ -77,6 +77,8 @@ export default function HomePage() {
         <ul>
           <li><a href="/types">Understand your type of IBM</a> — sporadic, familial, or hereditary</li>
           <li><a href="/stages">Learn about disease stages</a> — what to expect and how to prepare</li>
+          <li><a href="/treatment">Treatment options</a> — what works, what doesn't, and clinical trials</li>
+          <li><a href="/exercises">Safe exercises</a> — walking, aquatic therapy, resistance training, and the TMA home program</li>
           <li><a href="/tips/early">Early stage tips</a> — exercise, energy conservation, and finding specialists</li>
           <li><a href="/resources">Find support</a> — The Myositis Association, clinical trials, and specialist directories</li>
         </ul>
