@@ -22,7 +22,6 @@ import AdaptiveClothingPage from './pages/AdaptiveClothingPage'
 import HomeModsPage from './pages/HomeModsPage'
 import TreatmentPage from './pages/TreatmentPage'
 import ExercisesPage from './pages/ExercisesPage'
-import AnalyticsPage from './pages/AnalyticsPage'
 
 function App() {
   return (
@@ -51,7 +50,6 @@ function App() {
             <Route path="/home-modifications" element={<HomeModsPage />} />
             <Route path="/treatment" element={<TreatmentPage />} />
             <Route path="/exercises" element={<ExercisesPage />} />
-            <Route path="/analytics" element={<AnalyticsPage />} />
           </Route>
         </Routes>
       </BrowserRouter>

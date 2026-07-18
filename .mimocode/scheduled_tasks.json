@@ -1,0 +1,13 @@
+{
+  "tasks": [
+    {
+      "id": "f9e20b6e",
+      "cron": "3 9 * * 1",
+      "prompt": "Use the ibm-research-agent skill to search for new IBM research from the past week, write a blog post about any new findings, update blog.ts and the sitemap, commit to git, and push to origin.",
+      "createdAt": 1784341815614,
+      "recurring": true,
+      "createdBySessionId": "ses_08cfa6ab4ffeXc4Vj8YKPG69c2",
+      "durable": true
+    }
+  ]
+}

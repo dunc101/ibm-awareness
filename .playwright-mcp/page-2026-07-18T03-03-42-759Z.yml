@@ -1,0 +1,346 @@
+- generic [ref=f14e3]:
+  - status [ref=f14e4]
+  - generic [ref=f14e5]:
+    - link "Skip to main content ↓" [ref=f14e6] [cursor=pointer]:
+      - /url: "#main"
+      - generic [ref=f14e7]: Skip to main content
+      - text: ↓
+    - generic [ref=f14e8]:
+      - generic [ref=f14e12]:
+        - generic [ref=f14e13]:
+          - link [ref=f14e15] [cursor=pointer]:
+            - /url: /teams/dunc101
+            - img "Netlify" [ref=f14e17]
+          - button "Collapse team navigation" [pressed] [ref=f14e20] [cursor=pointer]:
+            - img "Toggle Navigation" [ref=f14e256]
+        - button [ref=f14e258] [cursor=pointer]
+        - list "Breadcrumb" [ref=f14e36]:
+          - listitem [ref=f14e37]:
+            - link [ref=f14e38] [cursor=pointer]:
+              - /url: /teams/dunc101/overview
+              - generic [ref=f14e39]:
+                - generic [ref=f14e40]: I
+                - generic: ibm-awareness
+            - button "Switch teams. Open menu" [ref=f14e44] [cursor=pointer]:
+              - generic [ref=f14e45]: Switch teams
+        - navigation "Team navigation" [ref=f14e49]:
+          - list [ref=f14e52]:
+            - listitem [ref=f14e53]:
+              - link [ref=f14e55] [cursor=pointer]:
+                - /url: /teams/dunc101/projects
+            - listitem [ref=f14e159]:
+              - link [ref=f14e161] [cursor=pointer]:
+                - /url: /teams/dunc101/builds
+            - listitem [ref=f14e58]:
+              - link [ref=f14e60] [cursor=pointer]:
+                - /url: /teams/dunc101/extensions
+            - listitem [ref=f14e63]:
+              - link [ref=f14e65] [cursor=pointer]:
+                - /url: /teams/dunc101/dns
+            - listitem [ref=f14e68]:
+              - link [ref=f14e70] [cursor=pointer]:
+                - /url: /teams/dunc101/members
+            - listitem [ref=f14e73]:
+              - link [ref=f14e75] [cursor=pointer]:
+                - /url: /teams/dunc101/log
+            - listitem [ref=f14e78]:
+              - link [ref=f14e80] [cursor=pointer]:
+                - /url: /teams/dunc101/security-scorecard
+            - listitem [ref=f14e83]:
+              - link [ref=f14e85] [cursor=pointer]:
+                - /url: /teams/dunc101/billing
+            - listitem [ref=f14e88]:
+              - link [ref=f14e90] [cursor=pointer]:
+                - /url: /teams/dunc101/settings
+            - listitem [ref=f14e93]:
+              - link [ref=f14e95] [cursor=pointer]:
+                - /url: https://create.netlify.com/team/6a38390c283476f5cfd03963
+        - link "Upgrade" [ref=f14e99] [cursor=pointer]:
+          - /url: /teams/dunc101/billing/pricing?upgrade=true
+        - button "User dunc101@gmail.com. Open menu" [ref=f14e103] [cursor=pointer]:
+          - generic "Dustin Duncan" [ref=f14e105]
+          - generic:
+            - generic: Dustin Duncan
+            - generic: dunc101@gmail.com
+      - generic [ref=f14e110]:
+        - generic [ref=f14e259]:
+          - generic [ref=f14e260]:
+            - list [ref=f14e261]:
+              - listitem [ref=f14e262]:
+                - link "Projects" [ref=f14e263] [cursor=pointer]:
+                  - /url: /teams/dunc101/projects
+              - listitem [ref=f14e264]
+              - listitem [ref=f14e267]:
+                - link "ibm-awareness.org" [ref=f14e268] [cursor=pointer]:
+                  - /url: /projects/ibm-awareness
+                - generic [ref=f14e270]:
+                  - button "Switch projects. Open menu" [ref=f14e271] [cursor=pointer]:
+                    - generic [ref=f14e272]: Switch projects
+                  - text: →
+            - generic [ref=f14e275]:
+              - combobox [ref=f14e277]:
+                - button "News. Open menu" [ref=f14e278] [cursor=pointer]:
+                  - generic [ref=f14e283]: News
+              - combobox [ref=f14e285]:
+                - button "Support. Open menu" [ref=f14e286] [cursor=pointer]:
+                  - generic [ref=f14e290]: Support
+          - generic [ref=f14e291]:
+            - navigation [ref=f14e294]:
+              - heading "Project navigation" [level=2] [ref=f14e295]
+              - list [ref=f14e296]:
+                - listitem [ref=f14e297]:
+                  - link "Project overview" [ref=f14e298] [cursor=pointer]:
+                    - /url: /projects/ibm-awareness/overview
+                - listitem [ref=f14e300]:
+                  - link "Project configuration" [ref=f14e301] [cursor=pointer]:
+                    - /url: /projects/ibm-awareness/configuration
+                - listitem [ref=f14e303]:
+                  - link "Deploys" [ref=f14e304] [cursor=pointer]:
+                    - /url: /projects/ibm-awareness/deploys
+                - listitem [ref=f14e306]:
+                  - link "Preview Servers" [ref=f14e307] [cursor=pointer]:
+                    - /url: /projects/ibm-awareness/preview-servers
+                - listitem [ref=f14e309]:
+                  - link "Agent runs" [ref=f14e310] [cursor=pointer]:
+                    - /url: /projects/ibm-awareness/agent-runs
+                - listitem [ref=f14e312]:
+                  - button [ref=f14e313] [cursor=pointer]:
+                    - generic [ref=f14e314]:
+                      - text: Logs & metrics
+                      - img "Expand sub-navigation" [ref=f14e315]
+                  - listitem [ref=f14e317]:
+                    - link [ref=f14e318] [cursor=pointer]:
+                      - /url: /projects/ibm-awareness/logs-and-metrics/observability
+                      - text: Observability
+                  - listitem [ref=f14e319]:
+                    - link [ref=f14e320] [cursor=pointer]:
+                      - /url: /projects/ibm-awareness/logs-and-metrics/functions
+                      - text: Functions
+                  - listitem [ref=f14e321]:
+                    - link [ref=f14e322] [cursor=pointer]:
+                      - /url: /projects/ibm-awareness/logs-and-metrics/edge-functions
+                      - text: Edge Functions
+                  - listitem [ref=f14e323]:
+                    - link [ref=f14e324] [cursor=pointer]:
+                      - /url: /projects/ibm-awareness/logs-and-metrics/analytics
+                      - text: Web Analytics
+                  - listitem [ref=f14e325]:
+                    - link [ref=f14e326] [cursor=pointer]:
+                      - /url: /projects/ibm-awareness/logs-and-metrics/rum
+                      - text: Real User Monitoring
+                  - listitem [ref=f14e327]:
+                    - link [ref=f14e328] [cursor=pointer]:
+                      - /url: /projects/ibm-awareness/logs-and-metrics/log-drains
+                      - text: Log Drains
+                  - listitem [ref=f14e329]:
+                    - link [ref=f14e330] [cursor=pointer]:
+                      - /url: /projects/ibm-awareness/logs-and-metrics/log
+                      - text: Audit log
+                - listitem [ref=f14e331]:
+                  - link "Web security" [ref=f14e332] [cursor=pointer]:
+                    - /url: /projects/ibm-awareness/security
+                - listitem [ref=f14e334]:
+                  - link "Domain management" [ref=f14e335] [cursor=pointer]:
+                    - /url: /projects/ibm-awareness/domain-management
+                - listitem [ref=f14e337]:
+                  - link "Forms" [ref=f14e338] [cursor=pointer]:
+                    - /url: /projects/ibm-awareness/forms
+                - listitem [ref=f14e340]:
+                  - link "Blobs" [ref=f14e341] [cursor=pointer]:
+                    - /url: /projects/ibm-awareness/blobs
+                - listitem [ref=f14e343]:
+                  - link "Database" [ref=f14e344] [cursor=pointer]:
+                    - /url: /projects/ibm-awareness/database
+            - main "Project overview" [ref=f14e346]:
+              - generic [ref=f14e349]:
+                - generic [ref=f14e350]:
+                  - generic [ref=f14e352]:
+                    - generic [ref=f14e354]:
+                      - generic [ref=f14e355]:
+                        - link "Go to site ibm-awareness" [ref=f14e356] [cursor=pointer]:
+                          - /url: https://ibm-awareness.org
+                        - button "Favorite project" [ref=f14e358] [cursor=pointer]:
+                          - img "Favorite project" [ref=f14e360]
+                      - generic [ref=f14e362]:
+                        - heading [level=1] [ref=f14e363]:
+                          - text: ibm-awareness
+                          - button "No exposed secrets detected" [ref=f14e367]
+                        - paragraph [ref=f14e369]:
+                          - link "ibm-awareness.org" [ref=f14e370] [cursor=pointer]:
+                            - /url: https://ibm-awareness.org
+                        - paragraph [ref=f14e371]:
+                          - generic [ref=f14e372]:
+                            - text: Deploys from
+                            - link "GitHub" [ref=f14e373] [cursor=pointer]:
+                              - /url: https://github.com/dunc101/ibm-awareness
+                            - text: .
+                        - paragraph [ref=f14e374]:
+                          - generic [ref=f14e375]:
+                            - time [ref=f14e376]: Published at 9:45 PM
+                            - text: .
+                    - link [ref=f14e380] [cursor=pointer]:
+                      - /url: /projects/ibm-awareness/configuration/general
+                  - generic [ref=f14e385]:
+                    - generic [ref=f14e386]:
+                      - generic [ref=f14e387]:
+                        - heading "Build with an AI agent New" [level=1] [ref=f14e388]:
+                          - generic [ref=f14e389]:
+                            - text: Build with an AI agent
+                            - generic [ref=f14e393]: New
+                        - generic [ref=f14e394]:
+                          - button "Prompt templates" [ref=f14e395] [cursor=pointer]
+                          - button "Project context" [ref=f14e399] [cursor=pointer]
+                      - generic [ref=f14e403]:
+                        - textbox "Describe the task you want to run" [ref=f14e405]:
+                          - /placeholder: Ask an agent to create a new page, build a dashboard, update an article, etc. Review, iterate and share.
+                        - generic [ref=f14e406]:
+                          - generic [ref=f14e407]:
+                            - generic [ref=f14e408]: Start with
+                            - generic [ref=f14e409]:
+                              - log [ref=f14e411]
+                              - generic [ref=f14e413] [cursor=pointer]:
+                                - generic [ref=f14e414]: OpenAI Codex
+                                - combobox "Agent" [ref=f14e419]
+                          - generic [ref=f14e424]:
+                            - button "Start voice input" [ref=f14e425] [cursor=pointer]:
+                              - img "Start voice input" [ref=f14e427]
+                            - button "Add images & files" [ref=f14e430] [cursor=pointer]:
+                              - img "Add images & files" [ref=f14e432]
+                            - link "Run task" [disabled] [ref=f14e435]
+                    - generic [ref=f14e439]:
+                      - text: The agent publishes changes in a preview - your live site won't change.
+                      - link "Learn more →" [ref=f14e440] [cursor=pointer]:
+                        - /url: https://docs.netlify.com/build/build-with-ai/agent-runners/overview/?utm_source=agent-runners-new-task-card
+                  - generic [ref=f14e442]:
+                    - heading [level=2] [ref=f14e444]:
+                      - link "Production deploys" [ref=f14e445] [cursor=pointer]:
+                        - /url: /projects/ibm-awareness/deploys?filter=master
+                    - list [ref=f14e449]:
+                      - listitem [ref=f14e450]:
+                        - paragraph [ref=f14e453] [cursor=pointer]:
+                          - generic [ref=f14e456]:
+                            - generic [ref=f14e457]:
+                              - generic [ref=f14e458]:
+                                - 'link "Production: master @6a9cb1a" [ref=f14e460]':
+                                  - /url: /projects/ibm-awareness/deploys/6a5ae8ab99f16d0008d19ade
+                                  - generic [ref=f14e461]:
+                                    - text: Production
+                                    - generic [ref=f14e462]:
+                                      - text: ":"
+                                      - generic [ref=f14e463]:
+                                        - generic "master" [ref=f14e464]
+                                        - text: "@6a9cb1a"
+                                - generic [ref=f14e465]: completed
+                              - button "More information" [ref=f14e467]
+                            - generic [ref=f14e469]:
+                              - time [ref=f14e470]: 9:44 PM
+                              - text: ": Add gene therapy and muscle ultrasound research blog posts, update sitemap"
+                        - link "Go to deploy details" [ref=f14e471] [cursor=pointer]:
+                          - /url: /projects/ibm-awareness/deploys/6a5ae8ab99f16d0008d19ade
+                          - img "Go to deploy details" [ref=f14e472]
+                      - listitem [ref=f14e474]:
+                        - paragraph [ref=f14e477] [cursor=pointer]:
+                          - generic [ref=f14e480]:
+                            - generic [ref=f14e481]:
+                              - generic [ref=f14e482]:
+                                - 'link "Production: master @c1696de" [ref=f14e484]':
+                                  - /url: /projects/ibm-awareness/deploys/6a5ae814ca0763000829db95
+                                  - generic [ref=f14e485]:
+                                    - text: Production
+                                    - generic [ref=f14e486]:
+                                      - text: ":"
+                                      - generic [ref=f14e487]:
+                                        - generic "master" [ref=f14e488]
+                                        - text: "@c1696de"
+                                - generic [ref=f14e489]: completed
+                              - button "More information" [ref=f14e491]
+                            - generic [ref=f14e493]:
+                              - time [ref=f14e494]: 9:42 PM
+                              - text: ": Add netlify.toml to lock build config (base=frontend, publish=dist)"
+                        - link "Go to deploy details" [ref=f14e495] [cursor=pointer]:
+                          - /url: /projects/ibm-awareness/deploys/6a5ae814ca0763000829db95
+                          - img "Go to deploy details" [ref=f14e496]
+                      - listitem [ref=f14e498]:
+                        - generic [ref=f14e500]:
+                          - paragraph [ref=f14e501]:
+                            - generic [ref=f14e503]:
+                              - text: Production
+                              - generic [ref=f14e504]:
+                                - text: ":"
+                                - generic [ref=f14e505]:
+                                  - generic "master" [ref=f14e506]
+                                  - text: "@406f664"
+                            - link "completed":
+                              - /url: /projects/ibm-awareness/deploys/6a5ae6fe8ce7c3b6acdfd3a8
+                          - paragraph [ref=f14e508]:
+                            - time [ref=f14e509]: 9:37 PM
+                            - text: ": No deploy message"
+                      - listitem [ref=f14e510]:
+                        - generic [ref=f14e512]:
+                          - paragraph [ref=f14e513]:
+                            - generic [ref=f14e515]:
+                              - text: Production
+                              - generic [ref=f14e516]:
+                                - text: ":"
+                                - generic [ref=f14e517]:
+                                  - generic "master" [ref=f14e518]
+                                  - text: "@32e9044"
+                            - link "completed":
+                              - /url: /projects/ibm-awareness/deploys/6a3879487cd9f4000850bac3
+                          - paragraph [ref=f14e520]:
+                            - time [ref=f14e521]: Jun 21
+                            - text: ": Add Home Modifications page: ramps, zero-entry hinges, smart home, kitchen/bedroom/vehicle mods, free hacks"
+                - generic [ref=f14e524]:
+                  - heading [level=2] [ref=f14e526]:
+                    - link "Observability" [ref=f14e527] [cursor=pointer]:
+                      - /url: /projects/ibm-awareness/logs-and-metrics/observability
+                  - generic [ref=f14e531]: Loading
+                  - generic [ref=f14e537]:
+                    - generic [ref=f14e538]:
+                      - generic [ref=f14e539]: Last hour
+                      - generic [ref=f14e542]: 21 requests
+                    - generic [ref=f14e544]:
+                      - generic [ref=f14e545]: Errors
+                      - generic [ref=f14e548]: 0.00%
+                    - link "Bandwidth 416.3 KB" [ref=f14e550] [cursor=pointer]:
+                      - /url: /projects/ibm-awareness/logs-and-metrics/observability?view=bandwidth
+                      - generic [ref=f14e551]:
+                        - generic [ref=f14e552]: Bandwidth
+                        - generic [ref=f14e556]: 416.3 KB
+                    - link "Functions 0.0%" [ref=f14e558] [cursor=pointer]:
+                      - /url: /projects/ibm-awareness/logs-and-metrics/observability?group_by=functions
+                      - generic [ref=f14e559]:
+                        - generic [ref=f14e560]: Functions
+                        - generic [ref=f14e564]: 0.0%
+                    - link "Non-browser 71.4%" [ref=f14e566] [cursor=pointer]:
+                      - /url: /projects/ibm-awareness/logs-and-metrics/observability?group_by=user_agent_categories&client_types=not_provided,ai-agent,crawler,seo-crawler,monitoring,tooling,page-preview,other
+                      - generic [ref=f14e567]:
+                        - generic [ref=f14e568]: Non-browser
+                        - generic [ref=f14e572]: 71.4%
+        - contentinfo [ref=f14e141]:
+          - generic [ref=f14e142]:
+            - navigation [ref=f14e143]:
+              - list "External links" [ref=f14e144]:
+                - listitem [ref=f14e145]:
+                  - link "Docs" [ref=f14e146] [cursor=pointer]:
+                    - /url: https://docs.netlify.com/
+                - listitem [ref=f14e147]:
+                  - link "Pricing" [ref=f14e148] [cursor=pointer]:
+                    - /url: https://www.netlify.com/pricing/
+                - listitem [ref=f14e149]:
+                  - link "Support" [ref=f14e150] [cursor=pointer]:
+                    - /url: https://www.netlify.com/support/
+                - listitem [ref=f14e151]:
+                  - link "Blog" [ref=f14e152] [cursor=pointer]:
+                    - /url: https://www.netlify.com/blog/
+                - listitem [ref=f14e153]:
+                  - link "Changelog" [ref=f14e154] [cursor=pointer]:
+                    - /url: https://www.netlify.com/changelog/
+                - listitem [ref=f14e155]:
+                  - link "Terms" [ref=f14e156] [cursor=pointer]:
+                    - /url: https://www.netlify.com/legal/terms-of-use/
+            - paragraph [ref=f14e157]:
+              - text: © 2026
+              - link "Netlify" [ref=f14e158] [cursor=pointer]:
+                - /url: https://www.netlify.com
+  - region "Notifications alt+T"

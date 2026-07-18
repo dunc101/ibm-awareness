@@ -1,0 +1,15 @@
+- generic [active] [ref=f65e1]:
+  - link "Amazon.com":
+    - /url: /ref=cs_503_logo
+    - img "Amazon.com" [ref=f65e2] [cursor=pointer]
+  - search [ref=f65e3]:
+    - generic [ref=f65e4]:
+      - textbox "Search" [ref=f65e5]
+      - button "Go" [ref=f65e6] [cursor=pointer]
+  - generic [ref=f65e7]:
+    - link "Sorry! Something went wrong on our end. Please go back and try again or go to Amazon's home page." [ref=f65e9] [cursor=pointer]:
+      - /url: /ref=cs_503_link
+      - img "Sorry! Something went wrong on our end. Please go back and try again or go to Amazon's home page." [ref=f65e10]
+    - link "Dogs of Amazon" [ref=f65e11] [cursor=pointer]:
+      - /url: /dogsofamazon/ref=cs_503_d
+      - img "Dogs of Amazon" [ref=f65e12]

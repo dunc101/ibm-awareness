@@ -1,0 +1,416 @@
+- generic [ref=f47e3]:
+  - status [ref=f47e4]
+  - generic [ref=f47e5]:
+    - link "Skip to main content ↓" [ref=f47e6] [cursor=pointer]:
+      - /url: "#main"
+      - generic [ref=f47e7]: Skip to main content
+      - text: ↓
+    - generic [ref=f47e8]:
+      - generic [ref=f47e12]:
+        - generic [ref=f47e13]:
+          - link [ref=f47e15] [cursor=pointer]:
+            - /url: /teams/dunc101
+            - img "Netlify" [ref=f47e17]
+          - button "Collapse team navigation" [ref=f47e20] [cursor=pointer]:
+            - img "Toggle Navigation" [ref=f47e22]
+        - button "Search Netlify… Ctrl K" [ref=f47e25] [cursor=pointer]:
+          - generic [ref=f47e26]:
+            - generic [ref=f47e27]: Search Netlify…
+            - generic [ref=f47e32]:
+              - generic [ref=f47e33]: Ctrl
+              - generic [ref=f47e34]: K
+        - list "Breadcrumb" [ref=f47e36]:
+          - listitem [ref=f47e37]:
+            - link "ibm-awareness" [ref=f47e38] [cursor=pointer]:
+              - /url: /teams/dunc101/overview
+              - generic [ref=f47e39]:
+                - generic [ref=f47e40]: I
+                - generic [ref=f47e42]: ibm-awareness
+            - button "Switch teams. Open menu" [ref=f47e44] [cursor=pointer]:
+              - generic [ref=f47e45]: Switch teams
+        - navigation "Team navigation" [ref=f47e49]:
+          - list [ref=f47e52]:
+            - listitem [ref=f47e53]:
+              - link "Projects" [ref=f47e55] [cursor=pointer]:
+                - /url: /teams/dunc101/projects
+            - listitem [ref=f47e58]:
+              - link "Builds" [ref=f47e60] [cursor=pointer]:
+                - /url: /teams/dunc101/builds
+            - listitem [ref=f47e63]:
+              - link "Extensions" [ref=f47e65] [cursor=pointer]:
+                - /url: /teams/dunc101/extensions
+            - listitem [ref=f47e68]:
+              - link "DNS" [ref=f47e70] [cursor=pointer]:
+                - /url: /teams/dunc101/dns
+            - listitem [ref=f47e73]:
+              - link "Members" [ref=f47e75] [cursor=pointer]:
+                - /url: /teams/dunc101/members
+            - listitem [ref=f47e78]:
+              - link "Audit log" [ref=f47e80] [cursor=pointer]:
+                - /url: /teams/dunc101/log
+            - listitem [ref=f47e83]:
+              - link "Security Scorecard" [ref=f47e85] [cursor=pointer]:
+                - /url: /teams/dunc101/security-scorecard
+            - listitem [ref=f47e88]:
+              - link "Usage & billing" [ref=f47e90] [cursor=pointer]:
+                - /url: /teams/dunc101/billing
+            - listitem [ref=f47e93]:
+              - link "Team settings" [ref=f47e95] [cursor=pointer]:
+                - /url: /teams/dunc101/settings
+            - listitem [ref=f47e98]:
+              - link "Visual editor dashboard" [ref=f47e100] [cursor=pointer]:
+                - /url: https://create.netlify.com/team/6a38390c283476f5cfd03963
+        - link "Upgrade" [ref=f47e104] [cursor=pointer]:
+          - /url: /teams/dunc101/billing/pricing?upgrade=true
+        - button "User dunc101@gmail.com. Open menu" [ref=f47e108] [cursor=pointer]:
+          - generic "Dustin Duncan" [ref=f47e110]
+          - generic [ref=f47e111]:
+            - generic [ref=f47e112]: Dustin Duncan
+            - generic [ref=f47e113]: dunc101@gmail.com
+      - generic [ref=f47e115]:
+        - generic [ref=f47e116]:
+          - generic [ref=f47e118]:
+            - combobox [ref=f47e120]:
+              - button "News. Open menu" [ref=f47e121] [cursor=pointer]:
+                - generic [ref=f47e126]: News
+            - combobox [ref=f47e128]:
+              - button "Support. Open menu" [ref=f47e129] [cursor=pointer]:
+                - generic [ref=f47e133]: Support
+          - main [ref=f47e134]:
+            - generic [ref=f47e135]:
+              - generic [ref=f47e136]:
+                - heading [level=1] [ref=f47e137]:
+                  - text: Usage & billing for ibm-awareness
+                  - link "Personal" [ref=f47e138] [cursor=pointer]:
+                    - /url: /teams/dunc101/billing
+                - paragraph [ref=f47e139]:
+                  - text: Current billing period runs from
+                  - strong [ref=f47e140]:
+                    - time [ref=f47e141]: Jul 3
+                    - text: to
+                    - time [ref=f47e142]: Aug 2
+                  - text: .
+                - generic [ref=f47e144]:
+                  - link [ref=f47e145] [cursor=pointer]:
+                    - /url: /teams/dunc101/billing#credit-balance
+                    - generic [ref=f47e147]:
+                      - term [ref=f47e148]: Credits available
+                      - definition [ref=f47e149]: "861"
+                    - text: →
+                  - link "0 Concurrent builds 0 out of /1 →" [ref=f47e150] [cursor=pointer]:
+                    - /url: /teams/dunc101/builds
+                    - meter [ref=f47e152]
+                    - generic [ref=f47e154]:
+                      - term [ref=f47e155]: Concurrent builds
+                      - definition [ref=f47e156]:
+                        - generic [ref=f47e157]:
+                          - generic [ref=f47e158]: "0"
+                          - generic [ref=f47e159]:
+                            - generic [ref=f47e160]: out of
+                            - text: /1
+                    - text: →
+                - paragraph [ref=f47e161]:
+                  - link "Learn more about billing in the docs →" [ref=f47e162] [cursor=pointer]:
+                    - /url: https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/
+              - generic [ref=f47e163]:
+                - link "Skip to content" [ref=f47e164] [cursor=pointer]:
+                  - /url: "#content"
+                - navigation [ref=f47e165]:
+                  - list "Sidebar" [ref=f47e166]:
+                    - listitem [ref=f47e167]:
+                      - link "General" [ref=f47e168] [cursor=pointer]:
+                        - /url: /teams/dunc101/billing/general#content
+                      - list [ref=f47e169]:
+                        - listitem [ref=f47e170]:
+                          - link "Current services" [ref=f47e171] [cursor=pointer]:
+                            - /url: /teams/dunc101/billing/general#current-services
+                        - listitem [ref=f47e172]:
+                          - link "Billing details" [ref=f47e173] [cursor=pointer]:
+                            - /url: /teams/dunc101/billing/general#billing-details
+                        - listitem [ref=f47e174]:
+                          - link "Invoices" [ref=f47e175] [cursor=pointer]:
+                            - /url: /teams/dunc101/billing/general#invoices
+                    - listitem [ref=f47e176]:
+                      - link "Account usage insights" [ref=f47e177] [cursor=pointer]:
+                        - /url: /teams/dunc101/billing/usage#content
+                      - list [ref=f47e178]:
+                        - listitem [ref=f47e179]:
+                          - link "Projects" [ref=f47e180] [cursor=pointer]:
+                            - /url: /teams/dunc101/billing/usage#projects
+                        - listitem [ref=f47e181]:
+                          - link "Credits" [ref=f47e182] [cursor=pointer]:
+                            - /url: /teams/dunc101/billing/usage#credits
+                        - listitem [ref=f47e183]:
+                          - link "Bandwidth" [ref=f47e184] [cursor=pointer]:
+                            - /url: /teams/dunc101/billing/usage#bandwidth
+                        - listitem [ref=f47e185]:
+                          - link "Web Requests" [ref=f47e186] [cursor=pointer]:
+                            - /url: /teams/dunc101/billing/usage#web-requests
+                        - listitem [ref=f47e187]:
+                          - link "Form submissions" [ref=f47e188] [cursor=pointer]:
+                            - /url: /teams/dunc101/billing/usage#form-submissions
+                        - listitem [ref=f47e189]:
+                          - link "AI inference" [ref=f47e190] [cursor=pointer]:
+                            - /url: /teams/dunc101/billing/usage#ai-inference
+                        - listitem [ref=f47e191]:
+                          - link "Builds" [ref=f47e192] [cursor=pointer]:
+                            - /url: /teams/dunc101/billing/usage#builds
+                        - listitem [ref=f47e193]:
+                          - link "Compute" [ref=f47e194] [cursor=pointer]:
+                            - /url: /teams/dunc101/billing/usage#compute
+                        - listitem [ref=f47e195]:
+                          - link "Image transformations" [ref=f47e196] [cursor=pointer]:
+                            - /url: /teams/dunc101/billing/usage#image-transformations
+                        - listitem [ref=f47e197]:
+                          - link "Members" [ref=f47e198] [cursor=pointer]:
+                            - /url: /teams/dunc101/billing/usage#members
+                - generic [ref=f47e199]:
+                  - generic [ref=f47e200]:
+                    - generic [ref=f47e201]:
+                      - heading [level=2] [ref=f47e202]:
+                        - link "Current services" [ref=f47e203] [cursor=pointer]:
+                          - /url: "#current-services"
+                      - paragraph [ref=f47e205]: Team plan details and additional team services and add-ons
+                    - region [ref=f47e206]:
+                      - generic [ref=f47e207]:
+                        - heading [level=3] [ref=f47e209]:
+                          - link "Plan details" [ref=f47e210] [cursor=pointer]:
+                            - /url: "#plan-details"
+                        - list [ref=f47e212]:
+                          - listitem [ref=f47e213]:
+                            - generic [ref=f47e214]:
+                              - paragraph [ref=f47e215]:
+                                - emphasis [ref=f47e216]: Personal plan
+                                - generic [ref=f47e217]:
+                                  - text: Effective from
+                                  - time [ref=f47e218]: Jul 3
+                              - list [ref=f47e219]:
+                                - listitem [ref=f47e220]: 1,000 credits/month
+                                - listitem [ref=f47e221]: Smart secret detection
+                                - listitem [ref=f47e222]: 7-day analytics & metrics
+                                - listitem [ref=f47e223]: Priority email support
+                              - paragraph [ref=f47e225]:
+                                - emphasis [ref=f47e226]: $9.00
+                        - paragraph [ref=f47e227]:
+                          - link "Learn more about plans on the pricing page →" [ref=f47e228] [cursor=pointer]:
+                            - /url: https://www.netlify.com/pricing#teams
+                        - link "Change team plan" [ref=f47e232] [cursor=pointer]:
+                          - /url: /teams/dunc101/billing/pricing
+                    - region [ref=f47e233]:
+                      - generic [ref=f47e234]:
+                        - heading [level=3] [ref=f47e236]:
+                          - link "Credit balance" [ref=f47e237] [cursor=pointer]:
+                            - /url: "#credit-balance"
+                        - generic [ref=f47e239]: Credits are spent in order of expiration, soonest first. Credit consumption may take a few minutes to be reflected.
+                        - list [ref=f47e240]:
+                          - listitem [ref=f47e241]:
+                            - generic [ref=f47e242]:
+                              - generic [ref=f47e243]:
+                                - emphasis [ref=f47e244]: 26 / 30 credits remaining
+                                - paragraph [ref=f47e245]:
+                                  - text: Expires
+                                  - time [ref=f47e246]: July 20, 2026
+                              - paragraph [ref=f47e249]:
+                                - text: Granted
+                                - time [ref=f47e250]: June 20, 2026
+                          - listitem [ref=f47e251]:
+                            - generic [ref=f47e252]:
+                              - generic [ref=f47e253]:
+                                - emphasis [ref=f47e254]: 835 / 1,000 credits remaining
+                                - paragraph [ref=f47e255]:
+                                  - text: Expires
+                                  - time [ref=f47e256]: August 2, 2026
+                              - paragraph [ref=f47e259]:
+                                - generic [ref=f47e260]: Personal plan credits
+                                - text: · Granted
+                                - time [ref=f47e261]: July 3, 2026
+                          - listitem [ref=f47e262]:
+                            - generic [ref=f47e263]:
+                              - paragraph [ref=f47e264]: Auto recharge credits
+                              - emphasis [ref=f47e267]:
+                                - generic [ref=f47e268]:
+                                  - button "More information" [ref=f47e270]
+                                  - text: Disabled
+                        - paragraph [ref=f47e272]:
+                          - link "Learn more about credits in the docs →" [ref=f47e273] [cursor=pointer]:
+                            - /url: https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/
+                        - generic [ref=f47e276]:
+                          - button "Purchase credits" [ref=f47e277] [cursor=pointer]
+                          - button "Configure auto recharge" [ref=f47e278] [cursor=pointer]
+                    - region [ref=f47e279]:
+                      - generic [ref=f47e280]:
+                        - heading [level=3] [ref=f47e282]:
+                          - link "Credit usage breakdown" [ref=f47e283] [cursor=pointer]:
+                            - /url: "#credit-usage-breakdown"
+                        - generic [ref=f47e285]: Your current credit usage for this billing period. Credit consumption may take a few minutes to appear.
+                        - list [ref=f47e286]:
+                          - listitem [ref=f47e287]:
+                            - generic [ref=f47e288]:
+                              - generic [ref=f47e289]:
+                                - text: Production deploys
+                                - button "More information" [ref=f47e291]
+                                - paragraph [ref=f47e293]: 11 deploys
+                              - paragraph [ref=f47e294]:
+                                - emphasis [ref=f47e296]: 165 credits
+                          - listitem [ref=f47e297]:
+                            - group [ref=f47e298]:
+                              - generic [ref=f47e299] [cursor=pointer]:
+                                - generic [ref=f47e300]:
+                                  - text: AI inference
+                                  - paragraph [ref=f47e301]: AI inference credits consumed by Agent Runners and the AI Gateway
+                                - paragraph [ref=f47e302]:
+                                  - emphasis [ref=f47e304]: 0 credits
+                          - listitem [ref=f47e305]:
+                            - generic [ref=f47e306]:
+                              - generic [ref=f47e307]:
+                                - text: Web requests
+                                - button "More information" [ref=f47e309]
+                                - paragraph [ref=f47e311]: 4,733 web requests
+                              - paragraph [ref=f47e312]:
+                                - emphasis [ref=f47e314]: 0.9 credits
+                          - listitem [ref=f47e315]:
+                            - group [ref=f47e316]:
+                              - generic [ref=f47e317] [cursor=pointer]:
+                                - generic [ref=f47e318]:
+                                  - text: Compute
+                                  - paragraph [ref=f47e319]: Compute credits consumed by your sites and databases
+                                - paragraph [ref=f47e320]:
+                                  - emphasis [ref=f47e322]: 0 credits
+                          - listitem [ref=f47e323]:
+                            - group [ref=f47e324]:
+                              - generic [ref=f47e325] [cursor=pointer]:
+                                - generic [ref=f47e326]:
+                                  - text: Bandwidth
+                                  - paragraph [ref=f47e327]: Bandwidth credits consumed by your sites and databases
+                                - paragraph [ref=f47e328]:
+                                  - emphasis [ref=f47e330]: 0.4 credits
+                          - listitem [ref=f47e331]:
+                            - generic [ref=f47e332]:
+                              - paragraph [ref=f47e333]:
+                                - emphasis [ref=f47e334]: Total credits consumed
+                              - paragraph [ref=f47e335]:
+                                - emphasis [ref=f47e336]: 166.4 credits
+                        - paragraph [ref=f47e337]:
+                          - link "Learn more about credits in the docs →" [ref=f47e338] [cursor=pointer]:
+                            - /url: https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/
+                    - region [ref=f47e339]:
+                      - generic [ref=f47e340]:
+                        - heading [level=3] [ref=f47e342]:
+                          - link "Team add-ons" [ref=f47e343] [cursor=pointer]:
+                            - /url: "#team-add-ons"
+                        - generic [ref=f47e345]: No currently enabled team add-ons
+                        - list
+                        - paragraph [ref=f47e346]:
+                          - link "Learn more about team add-ons on the pricing page →" [ref=f47e347] [cursor=pointer]:
+                            - /url: https://www.netlify.com/pricing#pricing-table
+                    - region [ref=f47e348]:
+                      - generic [ref=f47e349]:
+                        - heading [level=3] [ref=f47e351]:
+                          - link "Domains" [ref=f47e352] [cursor=pointer]:
+                            - /url: "#domains"
+                        - generic [ref=f47e354]: No domain purchases or renewals charged in this billing period yet
+                        - list
+                        - paragraph [ref=f47e355]:
+                          - link "Learn more about domains in the docs →" [ref=f47e356] [cursor=pointer]:
+                            - /url: https://docs.netlify.com/domains-https/netlify-dns/domain-registration/#app
+                  - generic [ref=f47e357]:
+                    - generic [ref=f47e358]:
+                      - heading [level=2] [ref=f47e359]:
+                        - link "Billing details" [ref=f47e360] [cursor=pointer]:
+                          - /url: "#billing-details"
+                      - paragraph [ref=f47e362]: Payment and billing information for this team
+                    - region [ref=f47e363]:
+                      - generic [ref=f47e364]:
+                        - heading [level=3] [ref=f47e366]:
+                          - link "Payment information" [ref=f47e367] [cursor=pointer]:
+                            - /url: "#payment-information"
+                        - generic [ref=f47e371]:
+                          - term [ref=f47e372]: "Payment method:"
+                          - definition [ref=f47e373]:
+                            - generic [ref=f47e374]: Visa ending in 3923
+                        - button "Change payment method" [ref=f47e380] [cursor=pointer]
+                    - region [ref=f47e381]:
+                      - generic [ref=f47e382]:
+                        - heading [level=3] [ref=f47e384]:
+                          - link "Billing information" [ref=f47e385] [cursor=pointer]:
+                            - /url: "#billing-information"
+                        - generic [ref=f47e387]:
+                          - generic [ref=f47e388]:
+                            - term [ref=f47e389]: "Name:"
+                            - definition [ref=f47e390]: Dustin Duncan
+                          - generic [ref=f47e391]:
+                            - term [ref=f47e392]: "Email:"
+                            - definition [ref=f47e393]: dunc101@gmail.com
+                          - generic [ref=f47e394]:
+                            - term [ref=f47e395]: "Details:"
+                            - definition [ref=f47e396]: No billing details set
+                        - button "Edit billing information" [ref=f47e400] [cursor=pointer]
+                    - region [ref=f47e401]:
+                      - generic [ref=f47e402]:
+                        - generic [ref=f47e403]:
+                          - heading [level=3] [ref=f47e404]:
+                            - link "Delete payment method" [ref=f47e405] [cursor=pointer]:
+                              - /url: "#delete-payment-method"
+                          - generic [ref=f47e407]: Read-only
+                        - paragraph [ref=f47e410]:
+                          - text: An active payment method is required to use the Personal plan. If you would like to remove your payment method, first downgrade this team to a
+                          - link "Free Plan →" [ref=f47e411] [cursor=pointer]:
+                            - /url: /teams/dunc101/billing/pricing
+                          - text: .
+                  - generic [ref=f47e412]:
+                    - generic [ref=f47e413]:
+                      - heading [level=2] [ref=f47e414]:
+                        - link "Invoices" [ref=f47e415] [cursor=pointer]:
+                          - /url: "#invoices"
+                      - paragraph [ref=f47e417]: Itemized statements of service charges
+                    - region [ref=f47e418]:
+                      - generic [ref=f47e419]:
+                        - heading [level=3] [ref=f47e421]:
+                          - link "Overdue invoices" [ref=f47e422] [cursor=pointer]:
+                            - /url: "#overdue-invoices"
+                        - paragraph [ref=f47e424]: No invoices
+                    - region [ref=f47e425]:
+                      - generic [ref=f47e426]:
+                        - heading [level=3] [ref=f47e428]:
+                          - link "Paid invoice receipts" [ref=f47e429] [cursor=pointer]:
+                            - /url: "#receipts"
+                        - list [ref=f47e431]:
+                          - listitem [ref=f47e432]:
+                            - generic [ref=f47e433]:
+                              - generic [ref=f47e434]:
+                                - term [ref=f47e435]:
+                                  - time [ref=f47e436]: Jul 3 at 9:17 AM
+                                - definition [ref=f47e437]: $9.00
+                              - paragraph [ref=f47e438]:
+                                - button "Download receipt" [ref=f47e439] [cursor=pointer]:
+                                  - img "Download receipt" [ref=f47e441]
+                        - paragraph [ref=f47e443]:
+                          - link "Contact billing support →" [ref=f47e444] [cursor=pointer]:
+                            - /url: https://www.netlify.com/support/?site_name=&message=&subject=&topic=&dnac=1&email=dunc101%40gmail.com&name=Dustin+Duncan#contact
+        - contentinfo [ref=f47e445]:
+          - generic [ref=f47e446]:
+            - navigation [ref=f47e447]:
+              - list "External links" [ref=f47e448]:
+                - listitem [ref=f47e449]:
+                  - link "Docs" [ref=f47e450] [cursor=pointer]:
+                    - /url: https://docs.netlify.com/
+                - listitem [ref=f47e451]:
+                  - link "Pricing" [ref=f47e452] [cursor=pointer]:
+                    - /url: https://www.netlify.com/pricing/
+                - listitem [ref=f47e453]:
+                  - link "Support" [ref=f47e454] [cursor=pointer]:
+                    - /url: https://www.netlify.com/support/
+                - listitem [ref=f47e455]:
+                  - link "Blog" [ref=f47e456] [cursor=pointer]:
+                    - /url: https://www.netlify.com/blog/
+                - listitem [ref=f47e457]:
+                  - link "Changelog" [ref=f47e458] [cursor=pointer]:
+                    - /url: https://www.netlify.com/changelog/
+                - listitem [ref=f47e459]:
+                  - link "Terms" [ref=f47e460] [cursor=pointer]:
+                    - /url: https://www.netlify.com/legal/terms-of-use/
+            - paragraph [ref=f47e461]:
+              - text: © 2026
+              - link "Netlify" [ref=f47e462] [cursor=pointer]:
+                - /url: https://www.netlify.com
+  - region "Notifications alt+T"

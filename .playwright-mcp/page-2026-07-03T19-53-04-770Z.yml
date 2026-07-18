@@ -1,0 +1,21 @@
+- banner [ref=f12e2]:
+  - button "Skip to content" [ref=f12e3] [cursor=pointer]:
+    - generic [ref=f12e5]: Skip to content
+  - button "Accessibility Feedback" [ref=f12e6] [cursor=pointer]:
+    - generic [ref=f12e8]: Accessibility Feedback
+  - generic [ref=f12e9]:
+    - link "Back to Bing search" [ref=f12e10] [cursor=pointer]:
+      - /url: /?FORM=Z9FD1
+      - heading "Back to Bing search" [level=1] [ref=f12e11]
+    - search [ref=f12e12]:
+      - button "Search" [ref=f12e15] [cursor=pointer]
+      - searchbox "Enter your search here - Search suggestions will show as you type" [ref=f12e16]: site:ibm-awareness.org
+      - button "Search using an image" [ref=f12e19] [cursor=pointer]
+  - complementary "Account Rewards and Preferences" [ref=f12e21]:
+    - button "Microsoft Rewards"
+    - link "Sign in" [ref=f12e22] [cursor=pointer]:
+      - /url: javascript:void(0)
+      - generic "Sign in" [ref=f12e23]
+  - generic [ref=f12e24]:
+    - generic [ref=f12e25]: One last step
+    - generic [ref=f12e26]: Please solve the challenge below to continue

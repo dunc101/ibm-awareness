@@ -1,0 +1,255 @@
+- generic [ref=f2e2]:
+  - navigation [ref=f2e3]:
+    - link "IBM IBM Awareness" [ref=f2e4] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f2e5]: IBM
+      - text: IBM Awareness
+    - generic [ref=f2e6]:
+      - list [ref=f2e7]:
+        - listitem [ref=f2e8]:
+          - link "Home" [ref=f2e9] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f2e10]:
+          - link "Types" [ref=f2e11] [cursor=pointer]:
+            - /url: /types
+        - listitem [ref=f2e12]:
+          - link "Stages" [ref=f2e13] [cursor=pointer]:
+            - /url: /stages
+        - listitem [ref=f2e14]:
+          - link "Treatment" [ref=f2e15] [cursor=pointer]:
+            - /url: /treatment
+        - listitem [ref=f2e16]:
+          - link "Exercises" [ref=f2e17] [cursor=pointer]:
+            - /url: /exercises
+        - listitem [ref=f2e18]:
+          - link "Tips" [ref=f2e19] [cursor=pointer]:
+            - /url: /tips
+        - listitem [ref=f2e20]:
+          - link "Advanced" [ref=f2e21] [cursor=pointer]:
+            - /url: /advanced
+        - listitem [ref=f2e22]:
+          - link "Resources" [ref=f2e23] [cursor=pointer]:
+            - /url: /resources
+      - button "Switch to dark mode" [ref=f2e24] [cursor=pointer]: ☾
+  - generic [ref=f2e25]:
+    - complementary [ref=f2e26]:
+      - generic [ref=f2e27]:
+        - generic [ref=f2e28]: Getting Started
+        - link "Just Diagnosed" [ref=f2e29] [cursor=pointer]:
+          - /url: /just-diagnosed
+      - generic [ref=f2e31]:
+        - generic [ref=f2e32]: About IBM
+        - link "Overview" [ref=f2e33] [cursor=pointer]:
+          - /url: /
+        - link "Types of IBM" [ref=f2e35] [cursor=pointer]:
+          - /url: /types
+        - link "Disease Stages" [ref=f2e37] [cursor=pointer]:
+          - /url: /stages
+        - link "Treatment" [ref=f2e39] [cursor=pointer]:
+          - /url: /treatment
+        - link "Exercises" [ref=f2e41] [cursor=pointer]:
+          - /url: /exercises
+      - generic [ref=f2e43]:
+        - generic [ref=f2e44]: Living with IBM
+        - link "Early Stage" [ref=f2e45] [cursor=pointer]:
+          - /url: /tips/early
+        - link "Middle Stage" [ref=f2e47] [cursor=pointer]:
+          - /url: /tips/middle
+        - link "Advanced Stage" [ref=f2e49] [cursor=pointer]:
+          - /url: /tips/advanced
+        - link "General Tips" [ref=f2e51] [cursor=pointer]:
+          - /url: /tips/general
+        - link "Adaptive Clothing" [ref=f2e53] [cursor=pointer]:
+          - /url: /adaptive-clothing
+        - link "Home Modifications" [ref=f2e55] [cursor=pointer]:
+          - /url: /home-modifications
+      - generic [ref=f2e57]:
+        - generic [ref=f2e58]: Advanced Stage
+        - link "Overview" [ref=f2e59] [cursor=pointer]:
+          - /url: /advanced
+        - link "Travel Tips" [ref=f2e61] [cursor=pointer]:
+          - /url: /advanced/travel
+        - link "Equipment Guide" [ref=f2e63] [cursor=pointer]:
+          - /url: /advanced/equipment
+        - link "Caregiving" [ref=f2e65] [cursor=pointer]:
+          - /url: /advanced/caregiving
+        - link "Bathroom & Toileting" [ref=f2e67] [cursor=pointer]:
+          - /url: /advanced/bathroom
+      - generic [ref=f2e69]:
+        - generic [ref=f2e70]: Support
+        - link "Resources" [ref=f2e71] [cursor=pointer]:
+          - /url: /resources
+        - link "Blog" [ref=f2e73] [cursor=pointer]:
+          - /url: /blog
+    - main [ref=f2e75]:
+      - generic [ref=f2e76]:
+        - heading "Exercise and IBM" [level=1] [ref=f2e77]
+        - paragraph [ref=f2e78]: The single most important thing you can do for yourself — safe, effective exercise guidelines for every stage of IBM
+      - generic [ref=f2e79]:
+        - heading "Why Exercise Matters" [level=2] [ref=f2e80]
+        - paragraph [ref=f2e81]: Exercise is currently the only proven management strategy for IBM. This is not a recommendation to "stay active" — it is a medical necessity. Research confirms that exercise is safe for IBM patients and does not accelerate disease progression.
+        - generic [ref=f2e82]:
+          - strong [ref=f2e83]: The inactivity penalty
+          - text: Muscles begin losing strength within 24-48 hours of inactivity. Maximum strength is lost within 6 weeks of inactivity. For someone with IBM, inactivity-related loss compounds the disease-related weakness — making it even harder to maintain function.
+        - paragraph [ref=f2e84]: The goal of exercise with IBM is not to build new muscle (the disease makes that extremely difficult). The goal is to maintain what you have for as long as possible, improve balance and coordination, and preserve your ability to perform daily activities.
+      - generic [ref=f2e85]:
+        - heading "Safe Exercise Types" [level=2] [ref=f2e86]
+        - generic [ref=f2e87]:
+          - generic [ref=f2e88]: "1"
+          - generic [ref=f2e89]:
+            - heading "Walking" [level=4] [ref=f2e90]
+            - paragraph [ref=f2e91]: The simplest, most accessible exercise. Walk at your own pace — there is no target speed or distance. Start with whatever you can do and gradually increase duration. Walking improves cardiovascular health, maintains leg strength, and helps with balance. Use a cane or walker if needed — the exercise benefit still counts.
+        - generic [ref=f2e92]:
+          - generic [ref=f2e93]: "2"
+          - generic [ref=f2e94]:
+            - heading "Aquatic Therapy (Water Exercise)" [level=4] [ref=f2e95]
+            - paragraph [ref=f2e96]: Water supports your body weight, reducing strain on weak muscles while providing natural resistance. Pool temperatures of 83-88°F are ideal. Aquatic therapy can include walking in water, leg lifts, arm movements, and gentle swimming. Many patients find this the most enjoyable form of exercise.
+        - generic [ref=f2e97]:
+          - generic [ref=f2e98]: "3"
+          - generic [ref=f2e99]:
+            - heading "Light Resistance Training" [level=4] [ref=f2e100]
+            - paragraph [ref=f2e101]: Resistance bands (Therabands) and very light weights (1-3 lbs) can help maintain muscle strength. Focus on slow, controlled movements. Avoid heavy weights or high-repetition sets that cause significant fatigue. The TMA's IBM Home Exercise Program includes specific resistance exercises.
+        - generic [ref=f2e102]:
+          - generic [ref=f2e103]: "4"
+          - generic [ref=f2e104]:
+            - heading "Balance Training" [level=4] [ref=f2e105]
+            - paragraph [ref=f2e106]: IBM patients have 2.5x higher fall risk than other inflammatory myopathy patients. Balance training is critical for fall prevention. Practice standing on one foot (near a wall or counter for support), walking heel-to-toe, and shifting weight between legs. Tai Chi and gentle yoga can also improve balance.
+        - generic [ref=f2e107]:
+          - generic [ref=f2e108]: "5"
+          - generic [ref=f2e109]:
+            - heading "Hand and Finger Exercises" [level=4] [ref=f2e110]
+            - paragraph [ref=f2e111]: Hand weakness affects everyday tasks like holding utensils, turning keys, and buttoning shirts. Squeeze a soft ball or putty (start with the lowest resistance), practice picking up small objects, and do finger extension exercises with a rubber band. The TheraPutty hand exercise program is a good starting point.
+        - generic [ref=f2e112]:
+          - generic [ref=f2e113]: "6"
+          - generic [ref=f2e114]:
+            - heading "Stretching and Flexibility" [level=4] [ref=f2e115]
+            - paragraph [ref=f2e116]: Gentle stretching helps prevent contractures (permanent tightening of muscles and tendons). Focus on stretching the quadriceps, hip flexors, hamstrings, calves, and forearm muscles. Hold each stretch for 20-30 seconds without bouncing.
+      - generic [ref=f2e117]:
+        - heading "The TMA IBM Home Exercise Program" [level=2] [ref=f2e118]
+        - paragraph [ref=f2e119]: "The Myositis Association has developed a structured 16-week home exercise program specifically designed for IBM patients. The program is divided into phases:"
+        - list [ref=f2e120]:
+          - listitem [ref=f2e121]:
+            - strong [ref=f2e122]: "Weeks 1-4:"
+            - text: Foundation phase — gentle exercises to establish a routine
+          - listitem [ref=f2e123]:
+            - strong [ref=f2e124]: "Weeks 5-8:"
+            - text: Building phase — gradually increasing intensity and duration
+          - listitem [ref=f2e125]:
+            - strong [ref=f2e126]: "Weeks 9-12:"
+            - text: Strengthening phase — more challenging exercises for maintaining function
+          - listitem [ref=f2e127]:
+            - strong [ref=f2e128]: "Weeks 13-16:"
+            - text: Maintenance phase — sustaining gains with a regular routine
+        - paragraph [ref=f2e129]: The program includes both upper and lower body exercises, with modifications for different ability levels. Download the free program from myositis.org.
+        - generic [ref=f2e130]:
+          - strong [ref=f2e131]: How to get the program
+          - text: Visit myositis.org and search for "IBM Home Exercise Program." The program is available as a free PDF download. Consider working with a physical therapist to personalize the exercises for your specific abilities and limitations.
+      - generic [ref=f2e132]:
+        - heading "How to Start Exercising" [level=2] [ref=f2e133]
+        - generic [ref=f2e134]:
+          - generic [ref=f2e135]: "1"
+          - generic [ref=f2e136]:
+            - heading "Talk to Your Doctor First" [level=4] [ref=f2e137]
+            - paragraph [ref=f2e138]: Before starting any exercise program, discuss it with your neurologist or rheumatologist. Let them know about your exercise plans so CK elevations from exercise aren't mistaken for disease activity.
+        - generic [ref=f2e139]:
+          - generic [ref=f2e140]: "2"
+          - generic [ref=f2e141]:
+            - heading "Start with One or Two Exercises" [level=4] [ref=f2e142]
+            - paragraph [ref=f2e143]: Don't try to do everything at once. Pick one or two exercises and do them daily for two weeks. Then add another exercise. This gradual approach prevents overexertion and builds a sustainable routine.
+        - generic [ref=f2e144]:
+          - generic [ref=f2e145]: "3"
+          - generic [ref=f2e146]:
+            - heading "Set Realistic Goals" [level=4] [ref=f2e147]
+            - paragraph [ref=f2e148]: The goal is consistency, not intensity. Five minutes of exercise every day is better than one hour once a week. Track what you do — even a simple notebook helps you see progress and stay motivated.
+        - generic [ref=f2e149]:
+          - generic [ref=f2e150]: "4"
+          - generic [ref=f2e151]:
+            - heading "Warm Up and Cool Down" [level=4] [ref=f2e152]
+            - paragraph [ref=f2e153]: Always warm up before exercise (5 minutes of gentle movement) and cool down after (5 minutes of stretching). This reduces the risk of muscle soreness and injury.
+      - generic [ref=f2e154]:
+        - heading "Warning Signs — When to Stop" [level=2] [ref=f2e155]
+        - strong [ref=f2e157]: "Stop exercising and consult your doctor if you experience:"
+        - list [ref=f2e158]:
+          - listitem [ref=f2e159]: Muscle soreness that lasts more than 60 minutes after exercise
+          - listitem [ref=f2e160]: New weakness in a muscle group that wasn't weak before
+          - listitem [ref=f2e161]: Swelling, redness, or heat in a joint or muscle
+          - listitem [ref=f2e162]: Chest pain, dizziness, or shortness of breath during exercise
+          - listitem [ref=f2e163]: Pain that gets worse during exercise (mild discomfort is normal, sharp pain is not)
+        - paragraph [ref=f2e164]: During flares (periods of increased disease activity), limit exercise to gentle walking and range-of-motion exercises. Don't stop moving entirely — just reduce intensity until the flare subsides.
+      - generic [ref=f2e165]:
+        - heading "Exercise at Every Stage" [level=2] [ref=f2e166]
+        - heading "Early Stage (Years 0-5)" [level=3] [ref=f2e167]
+        - paragraph [ref=f2e168]: Focus on maintaining strength and building good habits. Walking, aquatic therapy, and light resistance training are all appropriate. This is the best time to establish an exercise routine — it's easier to maintain than to rebuild.
+        - heading "Middle Stage (Years 5-10)" [level=3] [ref=f2e169]
+        - paragraph [ref=f2e170]: Adapt exercises to your current abilities. Use seated exercises if standing is difficult. Increase balance training as fall risk rises. Consider working with a physical therapist to modify the TMA program for your needs.
+        - heading "Advanced Stage (10+ Years)" [level=3] [ref=f2e171]
+        - paragraph [ref=f2e172]: Focus on range-of-motion exercises to prevent contractures. Seated and lying-down exercises are appropriate. Even small movements help maintain circulation and prevent complications of immobility.
+      - generic [ref=f2e173]:
+        - heading "Resources" [level=2] [ref=f2e174]
+        - list [ref=f2e175]:
+          - listitem [ref=f2e176]:
+            - link [ref=f2e177] [cursor=pointer]:
+              - /url: https://www.myositis.org/wp-content/uploads/2026/04/IBM-home-exercise-program.pdf
+              - strong [ref=f2e178]: TMA IBM Home Exercise Program
+            - text: — Free 16-week structured program (PDF download)
+          - listitem [ref=f2e179]:
+            - link [ref=f2e180] [cursor=pointer]:
+              - /url: https://www.myositis.org/about-myositis/treatment-disease-management/exercise-physical-therapy/
+              - strong [ref=f2e181]: TMA Exercise and Physical Therapy Guide
+            - text: — Complete exercise guidance with videos and presentations
+          - listitem [ref=f2e182]:
+            - link [ref=f2e183] [cursor=pointer]:
+              - /url: https://www.myositis.org/patient-support/find-physical-therapist/
+              - strong [ref=f2e184]: Find a Myositis Physical Therapist
+            - text: — TMA directory of PTs experienced with myositis
+          - listitem [ref=f2e185]:
+            - link [ref=f2e186] [cursor=pointer]:
+              - /url: https://www.hopkinsmyositis.org/myositis/inclusion-body-myositis/
+              - strong [ref=f2e187]: Johns Hopkins Myositis Center — IBM
+            - text: — Exercise guidance, specialist care, and education videos
+          - listitem [ref=f2e188]:
+            - link [ref=f2e189] [cursor=pointer]:
+              - /url: https://cureibm.org/treatment/exercise/
+              - strong [ref=f2e190]: Cure IBM — Exercise and Physical Therapy
+            - text: — Detailed exercise guide with obstacles, recommendations, and stretching
+          - listitem [ref=f2e191]:
+            - link [ref=f2e192] [cursor=pointer]:
+              - /url: https://www.myositis.org/patient-support/find-doctor/
+              - strong [ref=f2e193]: Find a Myositis Doctor
+            - text: — TMA directory of myositis specialists
+  - contentinfo [ref=f2e194]:
+    - generic [ref=f2e195]:
+      - strong [ref=f2e196]: "Medical Disclaimer:"
+      - text: The information on this website is for general informational and educational purposes only. It is not intended as a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of your physician or other qualified health provider with any questions you may have regarding a medical condition. Never disregard professional medical advice or delay in seeking it because of something you have read on this website. If you think you may have a medical emergency, call your doctor or emergency services immediately.
+    - generic [ref=f2e197]:
+      - generic [ref=f2e198]:
+        - heading "Inclusion Body Myositis Awareness" [level=3] [ref=f2e199]
+        - paragraph [ref=f2e200]: IBM is the most common acquired muscle disease in adults over 50, affecting approximately 20,000 people in the United States. While there is currently no cure, understanding the disease and connecting with resources can significantly improve quality of life.
+      - generic [ref=f2e201]:
+        - heading "Quick Links" [level=3] [ref=f2e202]
+        - list [ref=f2e203]:
+          - listitem [ref=f2e204]:
+            - link "The Myositis Association" [ref=f2e205] [cursor=pointer]:
+              - /url: https://myositis.org
+          - listitem [ref=f2e206]:
+            - link "Myositis Support & Understanding" [ref=f2e207] [cursor=pointer]:
+              - /url: https://understandingmyositis.org
+          - listitem [ref=f2e208]:
+            - link "NINDS - IBM" [ref=f2e209] [cursor=pointer]:
+              - /url: https://www.ninds.nih.gov/health-information/disorders/inclusion-body-myositis
+          - listitem [ref=f2e210]:
+            - link "Clinical Trials" [ref=f2e211] [cursor=pointer]:
+              - /url: https://clinicaltrials.gov
+          - listitem [ref=f2e212]:
+            - link "MDA" [ref=f2e213] [cursor=pointer]:
+              - /url: https://www.mda.org
+      - generic [ref=f2e214]:
+        - heading "Emergency" [level=3] [ref=f2e215]
+        - list [ref=f2e216]:
+          - listitem [ref=f2e217]: "TMA: 800-821-7356"
+          - listitem [ref=f2e218]: "MDA: 800-572-1717"
+          - listitem [ref=f2e219]: "Emergency: 911"
+    - generic [ref=f2e220]:
+      - text: IBM Awareness — Built with care for the IBM community — Not a substitute for medical advice
+      - link "Site Analytics" [ref=f2e222] [cursor=pointer]:
+        - /url: https://app.netlify.com/projects/ibm-awareness/analytics

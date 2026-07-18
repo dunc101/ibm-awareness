@@ -1,0 +1,261 @@
+- generic [ref=f1e2]:
+  - navigation [ref=f1e3]:
+    - link "IBM IBM Awareness" [ref=f1e4] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f1e5]: IBM
+      - text: IBM Awareness
+    - generic [ref=f1e6]:
+      - list [ref=f1e7]:
+        - listitem [ref=f1e8]:
+          - link "Home" [ref=f1e9] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f1e10]:
+          - link "Types" [ref=f1e11] [cursor=pointer]:
+            - /url: /types
+        - listitem [ref=f1e12]:
+          - link "Stages" [ref=f1e13] [cursor=pointer]:
+            - /url: /stages
+        - listitem [ref=f1e14]:
+          - link "Treatment" [ref=f1e15] [cursor=pointer]:
+            - /url: /treatment
+        - listitem [ref=f1e16]:
+          - link "Exercises" [ref=f1e17] [cursor=pointer]:
+            - /url: /exercises
+        - listitem [ref=f1e18]:
+          - link "Tips" [ref=f1e19] [cursor=pointer]:
+            - /url: /tips
+        - listitem [ref=f1e20]:
+          - link "Advanced" [ref=f1e21] [cursor=pointer]:
+            - /url: /advanced
+        - listitem [ref=f1e22]:
+          - link "Resources" [ref=f1e23] [cursor=pointer]:
+            - /url: /resources
+      - button "Switch to dark mode" [ref=f1e24] [cursor=pointer]: ☾
+  - generic [ref=f1e25]:
+    - complementary [ref=f1e26]:
+      - generic [ref=f1e27]:
+        - generic [ref=f1e28]: Getting Started
+        - link "Just Diagnosed" [ref=f1e29] [cursor=pointer]:
+          - /url: /just-diagnosed
+      - generic [ref=f1e31]:
+        - generic [ref=f1e32]: About IBM
+        - link "Overview" [ref=f1e33] [cursor=pointer]:
+          - /url: /
+        - link "Types of IBM" [ref=f1e35] [cursor=pointer]:
+          - /url: /types
+        - link "Disease Stages" [ref=f1e37] [cursor=pointer]:
+          - /url: /stages
+        - link "Treatment" [ref=f1e39] [cursor=pointer]:
+          - /url: /treatment
+        - link "Exercises" [ref=f1e41] [cursor=pointer]:
+          - /url: /exercises
+      - generic [ref=f1e43]:
+        - generic [ref=f1e44]: Living with IBM
+        - link "Early Stage" [ref=f1e45] [cursor=pointer]:
+          - /url: /tips/early
+        - link "Middle Stage" [ref=f1e47] [cursor=pointer]:
+          - /url: /tips/middle
+        - link "Advanced Stage" [ref=f1e49] [cursor=pointer]:
+          - /url: /tips/advanced
+        - link "General Tips" [ref=f1e51] [cursor=pointer]:
+          - /url: /tips/general
+        - link "Adaptive Clothing" [ref=f1e53] [cursor=pointer]:
+          - /url: /adaptive-clothing
+        - link "Home Modifications" [ref=f1e55] [cursor=pointer]:
+          - /url: /home-modifications
+      - generic [ref=f1e57]:
+        - generic [ref=f1e58]: Advanced Stage
+        - link "Overview" [ref=f1e59] [cursor=pointer]:
+          - /url: /advanced
+        - link "Travel Tips" [ref=f1e61] [cursor=pointer]:
+          - /url: /advanced/travel
+        - link "Equipment Guide" [ref=f1e63] [cursor=pointer]:
+          - /url: /advanced/equipment
+        - link "Caregiving" [ref=f1e65] [cursor=pointer]:
+          - /url: /advanced/caregiving
+        - link "Bathroom & Toileting" [ref=f1e67] [cursor=pointer]:
+          - /url: /advanced/bathroom
+      - generic [ref=f1e69]:
+        - generic [ref=f1e70]: Support
+        - link "Resources" [ref=f1e71] [cursor=pointer]:
+          - /url: /resources
+        - link "Blog" [ref=f1e73] [cursor=pointer]:
+          - /url: /blog
+    - main [ref=f1e75]:
+      - generic [ref=f1e76]:
+        - heading "Inclusion Body Myositis Treatment" [level=1] [ref=f1e77]
+        - paragraph [ref=f1e78]: What works, what doesn't, and what's being researched — a straightforward guide for patients and caregivers
+      - generic [ref=f1e79]:
+        - heading "The Current Reality" [level=2] [ref=f1e80]
+        - paragraph [ref=f1e81]: As of 2026, there is no FDA-approved treatment that stops, slows, or reverses IBM. This is the single most important thing to understand about this disease. Unlike polymyositis and dermatomyositis, IBM does not respond to corticosteroids or immunosuppressive drugs. Management focuses on maintaining function, managing symptoms, and adapting to changing abilities.
+        - generic [ref=f1e82]:
+          - strong [ref=f1e83]: Why IBM resists standard treatment
+          - text: "IBM has a dual pathology: autoimmune inflammation AND degenerative protein aggregation (amyloid-beta, TDP-43). Standard immunotherapy only addresses the inflammation. The degenerative component continues regardless of immune suppression."
+      - generic [ref=f1e84]:
+        - heading "What Currently Works" [level=2] [ref=f1e85]
+        - generic [ref=f1e86]:
+          - generic [ref=f1e87]: "1"
+          - generic [ref=f1e88]:
+            - heading "Exercise and Physical Therapy" [level=4] [ref=f1e89]
+            - paragraph [ref=f1e90]: Exercise is the only proven intervention for IBM. Research confirms it is safe and can improve quality of life. Walking, aquatic therapy, light resistance training, and balance training are all recommended. The goal is to maintain what you have — muscles begin losing strength within 24-48 hours of inactivity. Start with TMA's IBM Home Exercise Program and work with a physical therapist who understands myositis.
+        - generic [ref=f1e91]:
+          - generic [ref=f1e92]: "2"
+          - generic [ref=f1e93]:
+            - heading "IVIg (Intravenous Immunoglobulin)" [level=4] [ref=f1e94]
+            - paragraph [ref=f1e95]: IVIg is derived from donated blood plasma and modulates the immune system. Some studies suggest modest, temporary benefit in a subset of IBM patients. Benefits are generally short-lived and the treatment is expensive (typically $5,000-10,000 per infusion). Not all patients respond, and insurance coverage varies.
+        - generic [ref=f1e96]:
+          - generic [ref=f1e97]: "3"
+          - generic [ref=f1e98]:
+            - heading "Dysphagia Management" [level=4] [ref=f1e99]
+            - paragraph [ref=f1e100]: Difficulty swallowing affects 40-85% of IBM patients and is a major cause of morbidity. A speech-language pathologist can evaluate swallowing function and recommend dietary modifications, swallowing exercises, or in severe cases, a feeding tube. Aspiration pneumonia is the leading cause of death in myositis patients.
+        - generic [ref=f1e101]:
+          - generic [ref=f1e102]: "4"
+          - generic [ref=f1e103]:
+            - heading "Adaptive Equipment and Home Modifications" [level=4] [ref=f1e104]
+            - paragraph [ref=f1e105]: As weakness progresses, adaptive equipment maintains independence. Patient lifts, bidets, wheelchair modifications, and home modifications (grab bars, ramp access, stairlifts) allow continued living at home. Early planning prevents crisis situations.
+        - generic [ref=f1e106]:
+          - generic [ref=f1e107]: "5"
+          - generic [ref=f1e108]:
+            - heading "Fall Prevention" [level=4] [ref=f1e109]
+            - paragraph [ref=f1e110]: IBM patients have 2.5x higher fall risk than other inflammatory myopathy patients. Falls can cause hip fractures, skull fractures, and other serious injuries. Grab bars, non-slip flooring, balance training, and bone density monitoring (with calcium and vitamin D supplementation) are essential.
+      - generic [ref=f1e111]:
+        - heading "What Does NOT Work" [level=2] [ref=f1e112]
+        - strong [ref=f1e114]: "These treatments have been studied and shown to be ineffective for IBM:"
+        - list [ref=f1e115]:
+          - listitem [ref=f1e116]:
+            - strong [ref=f1e117]: "Corticosteroids (prednisone):"
+            - text: Effective for polymyositis and dermatomyositis but ineffective for IBM. Long-term use causes serious side effects including osteoporosis, diabetes, and weight gain.
+          - listitem [ref=f1e118]:
+            - strong [ref=f1e119]: "Methotrexate:"
+            - text: An immunosuppressive drug commonly used for other autoimmune conditions. Studies have not shown benefit for IBM.
+          - listitem [ref=f1e120]:
+            - strong [ref=f1e121]: "Azathioprine:"
+            - text: Another immunosuppressive drug. No demonstrated benefit for IBM.
+          - listitem [ref=f1e122]:
+            - strong [ref=f1e123]: "Mycophenolate mofetil:"
+            - text: Used for other inflammatory myopathies. Not effective for IBM.
+        - paragraph [ref=f1e124]: If you have been prescribed any of these medications for IBM, discuss with your doctor whether they are providing any benefit. Continuing ineffective treatment exposes you to side effects without addressing the disease.
+      - generic [ref=f1e125]:
+        - heading "Active Clinical Trials and Emerging Treatments" [level=2] [ref=f1e126]
+        - paragraph [ref=f1e127]: "The research pipeline for IBM is more active than it has ever been. Several approaches are being investigated:"
+        - generic [ref=f1e128]:
+          - generic [ref=f1e129]: "1"
+          - generic [ref=f1e130]:
+            - heading "Rapamycin (Sirolimus)" [level=4] [ref=f1e131]
+            - paragraph [ref=f1e132]: An mTOR inhibitor originally developed as an immunosuppressant, rapamycin is being studied for its potential to reduce protein aggregation and improve autophagy (the cell's cleanup system). Early results are mixed — some studies show potential benefit while others have been disappointing. Multiple clinical trials are ongoing.
+        - generic [ref=f1e133]:
+          - generic [ref=f1e134]: "2"
+          - generic [ref=f1e135]:
+            - heading "BCG Vaccine" [level=4] [ref=f1e136]
+            - paragraph [ref=f1e137]: The BCG vaccine (used for tuberculosis) is being investigated for IBM based on its immune-modulating properties. A clinical trial at Yale is examining whether BCG can improve muscle function in IBM patients.
+        - generic [ref=f1e138]:
+          - generic [ref=f1e139]: "3"
+          - generic [ref=f1e140]:
+            - heading "CAR T-Cell Therapy" [level=4] [ref=f1e141]
+            - paragraph [ref=f1e142]: Data from the EULAR 2026 Annual Meeting showed early results from the RESET-Myositis trial testing rese-cel (formerly CABA-201) in inflammatory myopathies. Results were mixed — 80% of dermatomyositis patients improved, but myositis patients had a 37.5% relapse rate. IBM-specific trials are needed.
+        - generic [ref=f1e143]:
+          - generic [ref=f1e144]: "4"
+          - generic [ref=f1e145]:
+            - heading "Anti-Amyloid Therapies" [level=4] [ref=f1e146]
+            - paragraph [ref=f1e147]: Since IBM involves amyloid-beta protein aggregation (similar to Alzheimer's disease), some researchers are exploring whether anti-amyloid drugs used for Alzheimer's could help IBM. This is still in early investigation stages.
+        - generic [ref=f1e148]:
+          - strong [ref=f1e149]: Finding Clinical Trials
+          - text: Visit ClinicalTrials.gov and search for "inclusion body myositis" to find current recruiting studies. The Myositis Association (myositis.org) also maintains a list of active trials and can help connect you with research centers.
+      - generic [ref=f1e150]:
+        - heading "Specialist Care" [level=2] [ref=f1e151]
+        - paragraph [ref=f1e152]: IBM is rare — most general neurologists and rheumatologists will see only a handful of cases in their career. Seeking care from a myositis specialist can make a significant difference in management and access to clinical trials.
+        - heading "Specialist Centers" [level=3] [ref=f1e153]
+        - list [ref=f1e154]:
+          - listitem [ref=f1e155]:
+            - strong [ref=f1e156]: Johns Hopkins Myositis Center
+            - text: — hopkinsmyositis.org — One of the leading myositis research and treatment centers
+          - listitem [ref=f1e157]:
+            - strong [ref=f1e158]: Yale IBM Registry
+            - text: — ysph.yale.edu/ibmregistry — Contribute to research and access specialist care
+          - listitem [ref=f1e159]:
+            - strong [ref=f1e160]: Cleveland Clinic
+            - text: — my.clevelandclinic.org — Neurological Institute with myositis expertise
+          - listitem [ref=f1e161]:
+            - strong [ref=f1e162]: Mayo Clinic
+            - text: — mayoclinic.org — Neuromuscular disease center
+          - listitem [ref=f1e163]:
+            - strong [ref=f1e164]: The Myositis Association
+            - text: — myositis.org — Find a Doctor directory for myositis-experienced specialists
+      - generic [ref=f1e165]:
+        - heading "What You Can Do Today" [level=2] [ref=f1e166]
+        - list [ref=f1e167]:
+          - listitem [ref=f1e168]:
+            - strong [ref=f1e169]: "Exercise:"
+            - text: Start or continue a regular exercise program. Walking is always safe at your own pace.
+          - listitem [ref=f1e170]:
+            - strong [ref=f1e171]: "Get a swallowing evaluation:"
+            - text: Don't wait for symptoms. A speech-language pathologist can catch problems early.
+          - listitem [ref=f1e172]:
+            - strong [ref=f1e173]: "Plan for equipment:"
+            - text: Don't wait for a crisis. Research patient lifts, bidets, and home modifications before you need them urgently.
+          - listitem [ref=f1e174]:
+            - strong [ref=f1e175]: "Find a specialist:"
+            - text: Seek care from a neurologist or rheumatologist experienced with myositis.
+          - listitem [ref=f1e176]:
+            - strong [ref=f1e177]: "Check clinical trials:"
+            - text: Visit ClinicalTrials.gov and myositis.org for current recruiting studies.
+          - listitem [ref=f1e178]:
+            - strong [ref=f1e179]: "Apply for disability early:"
+            - text: If IBM is affecting your ability to work, apply for SSDI. The IBM Functional Rating Scale supports your application.
+      - generic [ref=f1e180]:
+        - heading "Sources" [level=2] [ref=f1e181]
+        - list [ref=f1e182]:
+          - listitem [ref=f1e183]:
+            - link "NINDS — Inclusion Body Myositis" [ref=f1e184] [cursor=pointer]:
+              - /url: https://www.ninds.nih.gov/health-information/disorders/inclusion-body-myositis
+          - listitem [ref=f1e185]:
+            - link "Cleveland Clinic — IBM Symptoms & Treatment" [ref=f1e186] [cursor=pointer]:
+              - /url: https://my.clevelandclinic.org/health/diseases/15700-inclusion-body-myositis
+          - listitem [ref=f1e187]:
+            - link "Johns Hopkins Myositis Center — IBM" [ref=f1e188] [cursor=pointer]:
+              - /url: https://www.hopkinsmyositis.org/myositis/inclusion-body-myositis/
+          - listitem [ref=f1e189]:
+            - link "The Myositis Association — Exercise and Physical Therapy" [ref=f1e190] [cursor=pointer]:
+              - /url: https://www.myositis.org/about-myositis/treatment-disease-management/exercise-physical-therapy/
+          - listitem [ref=f1e191]:
+            - link "The Myositis Association — Clinical Trials" [ref=f1e192] [cursor=pointer]:
+              - /url: https://www.myositis.org/research/clinical-trials/
+          - listitem [ref=f1e193]:
+            - link "ClinicalTrials.gov — IBM Clinical Trials" [ref=f1e194] [cursor=pointer]:
+              - /url: https://clinicaltrials.gov/search?cond=Inclusion+Body+Myositis
+  - contentinfo [ref=f1e195]:
+    - generic [ref=f1e196]:
+      - strong [ref=f1e197]: "Medical Disclaimer:"
+      - text: The information on this website is for general informational and educational purposes only. It is not intended as a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of your physician or other qualified health provider with any questions you may have regarding a medical condition. Never disregard professional medical advice or delay in seeking it because of something you have read on this website. If you think you may have a medical emergency, call your doctor or emergency services immediately.
+    - generic [ref=f1e198]:
+      - generic [ref=f1e199]:
+        - heading "Inclusion Body Myositis Awareness" [level=3] [ref=f1e200]
+        - paragraph [ref=f1e201]: IBM is the most common acquired muscle disease in adults over 50, affecting approximately 20,000 people in the United States. While there is currently no cure, understanding the disease and connecting with resources can significantly improve quality of life.
+      - generic [ref=f1e202]:
+        - heading "Quick Links" [level=3] [ref=f1e203]
+        - list [ref=f1e204]:
+          - listitem [ref=f1e205]:
+            - link "The Myositis Association" [ref=f1e206] [cursor=pointer]:
+              - /url: https://myositis.org
+          - listitem [ref=f1e207]:
+            - link "Myositis Support & Understanding" [ref=f1e208] [cursor=pointer]:
+              - /url: https://understandingmyositis.org
+          - listitem [ref=f1e209]:
+            - link "NINDS - IBM" [ref=f1e210] [cursor=pointer]:
+              - /url: https://www.ninds.nih.gov/health-information/disorders/inclusion-body-myositis
+          - listitem [ref=f1e211]:
+            - link "Clinical Trials" [ref=f1e212] [cursor=pointer]:
+              - /url: https://clinicaltrials.gov
+          - listitem [ref=f1e213]:
+            - link "MDA" [ref=f1e214] [cursor=pointer]:
+              - /url: https://www.mda.org
+      - generic [ref=f1e215]:
+        - heading "Emergency" [level=3] [ref=f1e216]
+        - list [ref=f1e217]:
+          - listitem [ref=f1e218]: "TMA: 800-821-7356"
+          - listitem [ref=f1e219]: "MDA: 800-572-1717"
+          - listitem [ref=f1e220]: "Emergency: 911"
+    - generic [ref=f1e221]:
+      - text: IBM Awareness — Built with care for the IBM community — Not a substitute for medical advice
+      - link "Site Analytics" [ref=f1e223] [cursor=pointer]:
+        - /url: https://app.netlify.com/projects/ibm-awareness/analytics
