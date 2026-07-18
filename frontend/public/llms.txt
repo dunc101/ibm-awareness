@@ -29,6 +29,10 @@ IBM Awareness is an independent resource for people living with Inclusion Body M
 
 ### Blog
 - [Blog](https://ibm-awareness.org/blog) — Latest IBM research, product reviews, and patient stories
+- [Gene Therapy in Hereditary IBM](https://ibm-awareness.org/blog/gene-therapy-hereditary-ibm-mouse-model) — AAV.hBAG3 gene therapy improves phenotype in VCP mouse model (July 2026)
+- [Muscle Ultrasound for IBM Diagnosis](https://ibm-awareness.org/blog/muscle-ultrasound-ibm-diagnosis) — Ultrasound reflects IBM muscle damage patterns, correlates with MRI (July 2026)
+- [At-Home Hand Exercises for IBM](https://ibm-awareness.org/blog/at-home-hand-exercise-pilot-study-ibm) — TheraPutty pilot study shows potential signals of benefit (July 2026)
+- [IBM Falls and Fractures Risk](https://ibm-awareness.org/blog/ibm-falls-fractures-risk-and-new-clinical-trial-tool) — IBM carries 2.5x higher fall risk; new IBM-Health Index validated (July 2026)
 - [New IBM Research Model](https://ibm-awareness.org/blog/new-model-understanding-ibm-research) — Dr. Lloyd's cell model and CAR T-cell therapy trial results (July 2026)
 - [IBM Is Not Just Aging](https://ibm-awareness.org/blog/ibm-not-just-aging) — Why "it's just aging" is the wrong diagnosis
 - [Exercise and IBM](https://ibm-awareness.org/blog/exercise-with-ibm) — Why movement matters and what's safe
