@@ -1,7 +1,7 @@
 import { usePageTitle } from '../hooks/usePageTitle'
 
 export default function TipsMiddlePage() {
-  usePageTitle('Middle Stage IBM — Adaptive Equipment and Home Modifications', 'Adaptive equipment, home modifications, driving, and dysphagia management for middle-stage IBM.')
+  usePageTitle('Middle Stage IBM — Adaptive Equipment and Home Modifications', 'Adaptive equipment, home modifications, driving, and dysphagia management for middle-stage IBM.', 'https://ibm-awareness.org/og-images/tips-middle.png')
   return (
     <>
       <div className="page-header">

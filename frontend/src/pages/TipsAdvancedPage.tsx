@@ -1,7 +1,7 @@
 import { usePageTitle } from '../hooks/usePageTitle'
 
 export default function TipsAdvancedPage() {
-  usePageTitle('Advanced Stage IBM — Wheelchair, Respiratory and Nutrition Guide', 'Wheelchair selection, respiratory support, nutrition, pain management, and technology aids.')
+  usePageTitle('Advanced Stage IBM — Wheelchair, Respiratory and Nutrition Guide', 'Wheelchair selection, respiratory support, nutrition, pain management, and technology aids.', 'https://ibm-awareness.org/og-images/tips-advanced.png')
   return (
     <>
       <div className="page-header">

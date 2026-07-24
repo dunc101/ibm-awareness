@@ -2,11 +2,29 @@ import { useParams, Link } from 'react-router-dom'
 import { usePageTitle } from '../hooks/usePageTitle'
 import { blogPosts } from '../data/blog'
 
+const blogOgImages: Record<string, string> = {
+  'ibm-incidence-demographics-english-study': 'blog-incidence',
+  'gene-therapy-hereditary-ibm-mouse-model': 'blog-gene-therapy',
+  'muscle-ultrasound-ibm-diagnosis': 'blog-ultrasound',
+  'at-home-hand-exercise-pilot-study-ibm': 'blog-hand-exercises',
+  'ibm-falls-fractures-risk-and-new-clinical-trial-tool': 'blog-falls',
+  'new-model-understanding-ibm-research': 'blog-research-model',
+  'ibm-not-just-aging': 'blog-misdiagnosis',
+  'exercise-with-ibm': 'blog-exercise',
+  'travelling-with-ibm-equipment': 'blog-travel',
+  'bidets-for-ibm-patients': 'blog-bidets',
+  'disability-benefits-ibm': 'blog-disability',
+}
+
 export default function BlogPostPage() {
   const { slug } = useParams<{ slug: string }>()
   const post = blogPosts.find(p => p.slug === slug)
 
-  usePageTitle(post?.title || 'Blog Post', post?.description)
+  const ogImage = slug && blogOgImages[slug]
+    ? `https://ibm-awareness.org/og-images/${blogOgImages[slug]}.png`
+    : 'https://ibm-awareness.org/og-images/blog.png'
+
+  usePageTitle(post?.title || 'Blog Post', post?.description, ogImage)
 
   if (!post) {
     return (

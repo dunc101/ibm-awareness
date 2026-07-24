@@ -17,7 +17,7 @@ const tipsFaq = [
 ]
 
 export default function TipsEarlyPage() {
-  usePageTitle('Early Stage IBM Tips — What to Do After Diagnosis', 'Exercise, energy conservation, workplace accommodations, and finding specialists for early-stage IBM.')
+  usePageTitle('Early Stage IBM Tips — What to Do After Diagnosis', 'Exercise, energy conservation, workplace accommodations, and finding specialists for early-stage IBM.', 'https://ibm-awareness.org/og-images/tips-early.png')
 
   const faqSchema = {
     '@context': 'https://schema.org',

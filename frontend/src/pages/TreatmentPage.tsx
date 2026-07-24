@@ -21,7 +21,7 @@ const treatmentFaq = [
 ]
 
 export default function TreatmentPage() {
-  usePageTitle('IBM Treatment Options 2026 — What Works, What Doesn\'t', 'Current treatment options, clinical trials, and what works for inclusion body myositis — including IVIg, exercise, and emerging therapies.')
+  usePageTitle('IBM Treatment Options 2026 — What Works, What Doesn\'t', 'Current treatment options, clinical trials, and what works for inclusion body myositis — including IVIg, exercise, and emerging therapies.', 'https://ibm-awareness.org/og-images/treatment.png')
 
   const faqSchema = {
     '@context': 'https://schema.org',

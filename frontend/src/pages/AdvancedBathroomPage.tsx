@@ -1,7 +1,7 @@
 import { usePageTitle } from '../hooks/usePageTitle'
 
 export default function AdvancedBathroomPage() {
-  usePageTitle('Bathroom Modifications for IBM — Bidets, Lifts, and Grab Bars', 'Transfer equipment, portable lifts, commodes, urinals, bidets, and bathroom modifications for IBM patients.')
+  usePageTitle('Bathroom Modifications for IBM — Bidets, Lifts, and Grab Bars', 'Transfer equipment, portable lifts, commodes, urinals, bidets, and bathroom modifications for IBM patients.', 'https://ibm-awareness.org/og-images/bathroom.png')
   return (
     <>
       <div className="page-header">

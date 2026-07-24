@@ -21,7 +21,7 @@ const exerciseFaq = [
 ]
 
 export default function ExercisesPage() {
-  usePageTitle('Safe Exercises for IBM — Walking, Aquatic Therapy, Strength', 'Safe and effective exercise programs for inclusion body myositis — walking, aquatic therapy, resistance training, balance, and hand exercises.')
+  usePageTitle('Safe Exercises for IBM — Walking, Aquatic Therapy, Strength', 'Safe and effective exercise programs for inclusion body myositis — walking, aquatic therapy, resistance training, balance, and hand exercises.', 'https://ibm-awareness.org/og-images/exercises.png')
 
   const faqSchema = {
     '@context': 'https://schema.org',

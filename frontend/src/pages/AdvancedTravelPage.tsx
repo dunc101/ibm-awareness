@@ -1,7 +1,7 @@
 import { usePageTitle } from '../hooks/usePageTitle'
 
 export default function AdvancedTravelPage() {
-  usePageTitle('Traveling with IBM — Airline Tips, Hotels, and Equipment', 'Airline travel, accessible hotels, emergency preparedness, and TMA resources for traveling with IBM.')
+  usePageTitle('Traveling with IBM — Airline Tips, Hotels, and Equipment', 'Airline travel, accessible hotels, emergency preparedness, and TMA resources for traveling with IBM.', 'https://ibm-awareness.org/og-images/travel.png')
   return (
     <>
       <div className="page-header">

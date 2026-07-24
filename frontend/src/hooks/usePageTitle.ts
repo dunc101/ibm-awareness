@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 
-export function usePageTitle(title: string, description?: string) {
+export function usePageTitle(title: string, description?: string, ogImage?: string) {
   useEffect(() => {
     const fullTitle = title ? `${title} — IBM Awareness` : 'IBM Awareness — Inclusion Body Myositis Information'
     document.title = fullTitle
@@ -21,6 +21,14 @@ export function usePageTitle(title: string, description?: string) {
     let ogUrl = document.querySelector('meta[property="og:url"]') as HTMLMetaElement
     if (ogUrl) ogUrl.content = window.location.href
 
+    // Update og:image
+    if (ogImage) {
+      let ogImg = document.querySelector('meta[property="og:image"]') as HTMLMetaElement
+      if (ogImg) ogImg.content = ogImage
+      let twImg = document.querySelector('meta[name="twitter:image"]') as HTMLMetaElement
+      if (twImg) twImg.content = ogImage
+    }
+
     if (description) {
       let meta = document.querySelector('meta[name="description"]') as HTMLMetaElement
       if (!meta) {
@@ -34,5 +42,5 @@ export function usePageTitle(title: string, description?: string) {
       let twMeta = document.querySelector('meta[name="twitter:description"]') as HTMLMetaElement
       if (twMeta) twMeta.content = description
     }
-  }, [title, description])
+  }, [title, description, ogImage])
 }
