@@ -1,4 +1,4 @@
-import { render } from 'prerender';
+import render from 'prerender';
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
@@ -29,7 +29,9 @@ const routes = [
   '/exercises',
 ];
 
-// Blog post slugs
+// Blog post slugs - AUTO-GENERATED from blog.ts
+// Run: node -e "import('./src/data/blog.ts').then(m => console.log(JSON.stringify(m.blogPosts.map(p => p.slug))))"
+// Or just update this list when adding new posts
 const blogSlugs = [
   'ibm-incidence-demographics-english-study',
   'gene-therapy-hereditary-ibm-mouse-model',

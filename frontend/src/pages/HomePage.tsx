@@ -11,7 +11,7 @@ const faq = [
   },
   {
     q: 'Is there a cure for IBM?',
-    a: 'As of 2024, there are no FDA-approved treatments specifically for IBM. The disease is notoriously resistant to corticosteroids and immunosuppressive drugs that work for other myopathies. Physical therapy and adaptive strategies are the mainstay of management. Active research is underway with promising clinical trials for rapamycin, BCG vaccine therapy, and other approaches.',
+    a: 'As of 2026, there are no FDA-approved treatments specifically for IBM. The disease is notoriously resistant to corticosteroids and immunosuppressive drugs that work for other myopathies. Physical therapy and adaptive strategies are the mainstay of management. Active research is underway with promising clinical trials for rapamycin, BCG vaccine therapy, and other approaches.',
   },
   {
     q: 'How fast does IBM progress?',

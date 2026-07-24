@@ -2,7 +2,25 @@ import { useEffect } from 'react'
 
 export function usePageTitle(title: string, description?: string) {
   useEffect(() => {
-    document.title = title ? `${title} — IBM Awareness` : 'IBM Awareness — Inclusion Body Myositis Information'
+    const fullTitle = title ? `${title} — IBM Awareness` : 'IBM Awareness — Inclusion Body Myositis Information'
+    document.title = fullTitle
+
+    // Update og:title
+    let ogTitle = document.querySelector('meta[property="og:title"]') as HTMLMetaElement
+    if (ogTitle) ogTitle.content = fullTitle
+
+    // Update twitter:title
+    let twTitle = document.querySelector('meta[name="twitter:title"]') as HTMLMetaElement
+    if (twTitle) twTitle.content = fullTitle
+
+    // Update canonical URL
+    const canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement
+    if (canonical) canonical.href = window.location.href
+
+    // Update og:url
+    let ogUrl = document.querySelector('meta[property="og:url"]') as HTMLMetaElement
+    if (ogUrl) ogUrl.content = window.location.href
+
     if (description) {
       let meta = document.querySelector('meta[name="description"]') as HTMLMetaElement
       if (!meta) {
@@ -11,7 +29,6 @@ export function usePageTitle(title: string, description?: string) {
         document.head.appendChild(meta)
       }
       meta.content = description
-      // Also update OG description
       let ogMeta = document.querySelector('meta[property="og:description"]') as HTMLMetaElement
       if (ogMeta) ogMeta.content = description
       let twMeta = document.querySelector('meta[name="twitter:description"]') as HTMLMetaElement
