@@ -1,7 +1,7 @@
 import { usePageTitle } from '../hooks/usePageTitle'
 
 export default function TipsGeneralPage() {
-  usePageTitle('General Tips', 'Explaining IBM to others, insurance navigation, support groups, clinical trials, and disability benefits.')
+  usePageTitle('IBM Tips — Insurance, Disability Benefits, and Support Groups', 'Explaining IBM to others, insurance navigation, support groups, clinical trials, and disability benefits.')
   return (
     <>
       <div className="page-header">

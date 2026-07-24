@@ -28,6 +28,7 @@ export default function BlogPostPage() {
     headline: post.title,
     description: post.description,
     datePublished: post.date,
+    dateModified: post.date,
     author: {
       '@type': 'Organization',
       name: 'IBM Awareness',
@@ -35,13 +36,39 @@ export default function BlogPostPage() {
     publisher: {
       '@type': 'Organization',
       name: 'IBM Awareness',
-      url: 'https://ibm-awareness.netlify.app',
+      url: 'https://ibm-awareness.org',
     },
+  }
+
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: 'https://ibm-awareness.org',
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Blog',
+        item: 'https://ibm-awareness.org/blog',
+      },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: post.title,
+        item: `https://ibm-awareness.org/blog/${post.slug}`,
+      },
+    ],
   }
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <div className="page-header">
         <div style={{ marginBottom: 12 }}>
@@ -55,11 +82,17 @@ export default function BlogPostPage() {
       </div>
 
       <div className="card">
-        {post.content.map((paragraph, i) => (
-          <p key={i} style={{ marginBottom: 16, lineHeight: 1.75 }}>
-            {paragraph}
-          </p>
-        ))}
+        {post.content.map((paragraph, i) => {
+          const isHeading = !paragraph.startsWith('•') && !paragraph.includes('.') && paragraph.length < 80 && i > 0
+          if (isHeading) {
+            return <h2 key={i} style={{ marginTop: 24, marginBottom: 12 }}>{paragraph}</h2>
+          }
+          return (
+            <p key={i} style={{ marginBottom: 16, lineHeight: 1.75 }}>
+              {paragraph}
+            </p>
+          )
+        })}
       </div>
 
       <div className="card">
@@ -80,6 +113,12 @@ export default function BlogPostPage() {
           <li><a href="/advanced/bathroom">Bathroom & Toileting</a> — Equipment, bidets, and transfer techniques</li>
           <li><a href="/advanced/travel">Travel Tips</a> — Airlines, hotels, and emergency preparedness</li>
           <li><a href="/tips/general">General Tips</a> — Insurance, disability benefits, and support groups</li>
+        </ul>
+        <h3 style={{ marginTop: 16 }}>More Research</h3>
+        <ul>
+          {blogPosts.filter(p => p.slug !== post.slug && p.category === 'Research').slice(0, 3).map(p => (
+            <li key={p.slug}><a href={`/blog/${p.slug}`}>{p.title}</a></li>
+          ))}
         </ul>
       </div>
     </>
