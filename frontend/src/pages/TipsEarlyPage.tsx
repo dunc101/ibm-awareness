@@ -1,10 +1,41 @@
 import { usePageTitle } from '../hooks/usePageTitle'
 import Breadcrumb from '../components/Breadcrumb'
 
+const tipsFaq = [
+  {
+    q: 'What should I do first after an IBM diagnosis?',
+    a: 'Start with exercise (TMA\'s IBM Home Exercise Program), get a swallowing evaluation from a speech-language pathologist, find a myositis-experienced neurologist or rheumatologist, and begin energy conservation strategies.',
+  },
+  {
+    q: 'Can I still work with early-stage IBM?',
+    a: 'Many people continue working in early stages. Request workplace accommodations early under the ADA — ergonomic tools, modified schedules, or remote work options. Document your limitations and consider vocational rehabilitation if needed.',
+  },
+  {
+    q: 'How often should I exercise with IBM?',
+    a: 'Most physical therapists recommend exercising 3-5 times per week with rest days between sessions. Muscles lose strength within 24-48 hours of inactivity, so regular movement is important. Start slowly and build over 6-12 weeks.',
+  },
+]
+
 export default function TipsEarlyPage() {
   usePageTitle('Early Stage IBM Tips — What to Do After Diagnosis', 'Exercise, energy conservation, workplace accommodations, and finding specialists for early-stage IBM.')
+
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: tipsFaq.map(f => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: f.a,
+      },
+    })),
+  }
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+
       <Breadcrumb items={[
         { label: 'Home', href: '/' },
         { label: 'Tips', href: '/tips/early' },

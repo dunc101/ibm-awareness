@@ -5,8 +5,24 @@ import { blogPosts } from '../data/blog'
 export default function BlogPage() {
   usePageTitle('Blog', 'Articles about living with IBM — diagnosis, daily tips, equipment, travel, and financial guidance.')
 
+  const itemListSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'IBM Awareness Blog',
+    description: 'Articles about living with Inclusion Body Myositis — diagnosis, daily living, equipment, travel, and financial guidance.',
+    numberOfItems: blogPosts.length,
+    itemListElement: blogPosts.map((post, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      url: `https://ibm-awareness.org/blog/${post.slug}`,
+      name: post.title,
+    })),
+  }
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
+
       <div className="page-header">
         <h1>Blog</h1>
         <p className="subtitle">Practical articles about living with IBM — diagnosis, daily living, equipment, travel, and more</p>
