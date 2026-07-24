@@ -1,4 +1,5 @@
 import { usePageTitle } from '../hooks/usePageTitle'
+import Breadcrumb from '../components/Breadcrumb'
 
 const exerciseFaq = [
   {
@@ -38,6 +39,11 @@ export default function ExercisesPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+
+      <Breadcrumb items={[
+        { label: 'Home', href: '/' },
+        { label: 'Exercises' },
+      ]} />
 
       <div className="page-header">
         <h1>Exercise and IBM</h1>

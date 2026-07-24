@@ -1,4 +1,4 @@
 [build]
   base = "frontend"
-  command = "npm run build && npm run prerender"
+  command = "npm run sitemap && npm run build && npm run prerender"
   publish = "dist"

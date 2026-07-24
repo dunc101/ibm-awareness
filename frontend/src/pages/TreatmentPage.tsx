@@ -1,4 +1,5 @@
 import { usePageTitle } from '../hooks/usePageTitle'
+import Breadcrumb from '../components/Breadcrumb'
 
 const treatmentFaq = [
   {
@@ -38,6 +39,11 @@ export default function TreatmentPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+
+      <Breadcrumb items={[
+        { label: 'Home', href: '/' },
+        { label: 'Treatment' },
+      ]} />
 
       <div className="page-header">
         <h1>Inclusion Body Myositis Treatment</h1>

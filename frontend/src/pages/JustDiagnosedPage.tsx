@@ -1,4 +1,5 @@
 import { usePageTitle } from '../hooks/usePageTitle'
+import Breadcrumb from '../components/Breadcrumb'
 
 const steps = [
   {
@@ -99,6 +100,11 @@ export default function JustDiagnosedPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
+
+      <Breadcrumb items={[
+        { label: 'Home', href: '/' },
+        { label: 'Just Diagnosed' },
+      ]} />
 
       <div className="page-header">
         <h1>Just Diagnosed with IBM</h1>

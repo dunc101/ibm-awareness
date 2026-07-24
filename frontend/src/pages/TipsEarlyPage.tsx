@@ -1,9 +1,16 @@
 import { usePageTitle } from '../hooks/usePageTitle'
+import Breadcrumb from '../components/Breadcrumb'
 
 export default function TipsEarlyPage() {
   usePageTitle('Early Stage IBM Tips — What to Do After Diagnosis', 'Exercise, energy conservation, workplace accommodations, and finding specialists for early-stage IBM.')
   return (
     <>
+      <Breadcrumb items={[
+        { label: 'Home', href: '/' },
+        { label: 'Tips', href: '/tips/early' },
+        { label: 'Early Stage' },
+      ]} />
+
       <div className="page-header">
         <h1>Early Stage Tips</h1>
         <p className="subtitle">Practical advice for the first years after diagnosis — building a foundation for living well with IBM</p>
