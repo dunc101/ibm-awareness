@@ -1,12 +1,14 @@
-import render from 'prerender';
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'fs';
-import { join, dirname } from 'path';
+import { chromium } from 'playwright';
+import { readFileSync, writeFileSync, mkdirSync, statSync } from 'fs';
+import { createServer } from 'http';
+import { join, dirname, extname } from 'path';
 import { fileURLToPath } from 'url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const distDir = join(__dirname, 'dist');
+const PORT = 4174;
 
-// Routes to prerender
+// Static routes to prerender
 const routes = [
   '/',
   '/types',
@@ -29,70 +31,96 @@ const routes = [
   '/exercises',
 ];
 
-// Blog post slugs - AUTO-GENERATED from blog.ts
-// Run: node -e "import('./src/data/blog.ts').then(m => console.log(JSON.stringify(m.blogPosts.map(p => p.slug))))"
-// Or just update this list when adding new posts
-const blogSlugs = [
-  'ibm-incidence-demographics-english-study',
-  'gene-therapy-hereditary-ibm-mouse-model',
-  'muscle-ultrasound-ibm-diagnosis',
-  'at-home-hand-exercise-pilot-study-ibm',
-  'ibm-falls-fractures-risk-and-new-clinical-trial-tool',
-  'new-model-understanding-ibm-research',
-  'ibm-not-just-aging',
-  'exercise-with-ibm',
-  'travelling-with-ibm-equipment',
-  'bidets-for-ibm-patients',
-  'disability-benefits-ibm',
-];
+// Blog post slugs - AUTO-GENERATED from blog.ts (same extraction as generate-sitemap.mjs)
+const blogContent = readFileSync(join(__dirname, 'src', 'data', 'blog.ts'), 'utf-8');
+const blogSlugs = [...blogContent.matchAll(/slug:\s*'([^']+)'/g)].map((m) => m[1]);
+
+const MIME = {
+  '.html': 'text/html; charset=utf-8',
+  '.js': 'text/javascript',
+  '.css': 'text/css',
+  '.svg': 'image/svg+xml',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.webp': 'image/webp',
+  '.gif': 'image/gif',
+  '.ico': 'image/x-icon',
+  '.json': 'application/json',
+  '.webmanifest': 'application/manifest+json',
+  '.woff2': 'font/woff2',
+  '.woff': 'font/woff',
+  '.ttf': 'font/ttf',
+  '.txt': 'text/plain',
+  '.xml': 'application/xml',
+};
 
 async function prerenderRoutes() {
   console.log('Starting prerender...');
-  
-  for (const route of routes) {
+
+  // Serve the built dist with an SPA fallback to index.html
+  const server = createServer((req, res) => {
+    let pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
+    if (pathname === '/') pathname = '/index.html';
+    let filePath = join(distDir, pathname);
+    let isFile = false;
     try {
-      const result = await render({
-        url: `https://ibm-awareness.org${route}`,
-        // Use the built index.html as template
-        html: readFileSync(join(distDir, 'index.html'), 'utf-8'),
+      isFile = statSync(filePath).isFile();
+    } catch {
+      isFile = false;
+    }
+    if (!filePath.startsWith(distDir) || !isFile) {
+      filePath = join(distDir, 'index.html');
+    }
+    const content = readFileSync(filePath);
+    const ext = extname(filePath);
+    res.setHeader('Content-Type', MIME[ext] || 'application/octet-stream');
+    res.end(content);
+  });
+  await new Promise((resolve) => server.listen(PORT, resolve));
+
+  const browser = await chromium.launch();
+  const page = await browser.newPage();
+
+  // Don't let third-party scripts (analytics, etc.) slow down or fail rendering
+  await page.route('**/*', (route) => {
+    const url = route.request().url();
+    if (/googletagmanager\.com|google-analytics\.com|gtag\.js|fontawesome|googleapis\.com\/css/.test(url)) {
+      return route.abort();
+    }
+    return route.continue();
+  });
+
+  const allRoutes = [...routes, ...blogSlugs.map((slug) => `/blog/${slug}`)];
+  let failed = 0;
+
+  for (const route of allRoutes) {
+    try {
+      await page.goto(`http://localhost:${PORT}${route}`, {
+        waitUntil: 'domcontentloaded',
+        timeout: 30000,
       });
-      
-      const outputPath = join(distDir, route === '/' ? 'index.html' : `${route}/index.html`);
-      const outputDir = dirname(outputPath);
-      
-      if (!existsSync(outputDir)) {
-        mkdirSync(outputDir, { recursive: true });
-      }
-      
-      writeFileSync(outputPath, result.html);
+      await page.waitForSelector('#root:not(:empty)', { timeout: 15000 });
+      await page.waitForTimeout(150);
+
+      const html = await page.content();
+      const outputPath = route === '/' ? join(distDir, 'index.html') : join(distDir, route, 'index.html');
+      mkdirSync(dirname(outputPath), { recursive: true });
+      writeFileSync(outputPath, html);
       console.log(`Prerendered: ${route}`);
     } catch (error) {
+      failed += 1;
       console.error(`Failed to prerender ${route}:`, error.message);
     }
   }
-  
-  // Prerender blog posts
-  for (const slug of blogSlugs) {
-    try {
-      const result = await render({
-        url: `https://ibm-awareness.org/blog/${slug}`,
-        html: readFileSync(join(distDir, 'index.html'), 'utf-8'),
-      });
-      
-      const outputPath = join(distDir, 'blog', slug, 'index.html');
-      const outputDir = dirname(outputPath);
-      
-      if (!existsSync(outputDir)) {
-        mkdirSync(outputDir, { recursive: true });
-      }
-      
-      writeFileSync(outputPath, result.html);
-      console.log(`Prerendered: /blog/${slug}`);
-    } catch (error) {
-      console.error(`Failed to prerender /blog/${slug}:`, error.message);
-    }
+
+  await browser.close();
+  await new Promise((resolve) => server.close(resolve));
+
+  if (failed > 0) {
+    console.error(`Prerender FAILED: ${failed} route(s) did not render.`);
+    process.exit(1);
   }
-  
   console.log('Prerender complete!');
 }
 

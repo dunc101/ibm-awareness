@@ -1,4 +1,10 @@
 [build]
   base = "frontend"
-  command = "npm run sitemap && npm run build && npm run prerender"
+  command = "npx playwright install chromium && npm run sitemap && npm run build && npm run prerender"
   publish = "dist"
+
+[build.environment]
+  PLAYWRIGHT_BROWSERS_PATH = "/opt/build/cache/ms-playwright"
+
+[[cache]]
+  path = "/opt/build/cache/ms-playwright"

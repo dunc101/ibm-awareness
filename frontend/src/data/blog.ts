@@ -12,7 +12,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'il6-jak-stat-ibm-inflammation-study',
     title: 'New Study Links Overactive IL-6 Inflammation in IBM Muscle to a Pathway Trials Are Already Targeting',
-    date: '2026-08-07',
+    date: '2026-08-08',
     category: 'Research',
     description: 'A new peer-reviewed study found that the IL-6/JAK/STAT3 inflammation pathway is hyperactive in IBM muscle — and that the body\'s natural brakes on that pathway are weakened. Here is what it means.',
     content: [
@@ -38,7 +38,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'australian-pilot-trial-ibm-biomarkers',
     title: 'New Australian Collaboration Launches an IBM Pilot Trial — and a Way to Spot Progress Far Earlier',
-    date: '2026-08-07',
+    date: '2026-08-08',
     category: 'Research',
     description: 'The Snow Centre for Immune Health, WEHI, and the Royal Melbourne Hospital are joining forces on a pilot clinical trial targeting immune pathways in IBM, with a focus on detecting treatment effects much earlier than current methods allow.',
     content: [
