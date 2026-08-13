@@ -103,7 +103,9 @@ async function prerenderRoutes() {
       await page.waitForSelector('#root:not(:empty)', { timeout: 15000 });
       await page.waitForTimeout(150);
 
-      const html = await page.content();
+      // Canonical/og:url get set to window.location.href at runtime, which is
+      // localhost during prerendering — rewrite to the production origin.
+      const html = (await page.content()).replaceAll(`http://localhost:${PORT}`, 'https://ibm-awareness.org');
       const outputPath = route === '/' ? join(distDir, 'index.html') : join(distDir, route, 'index.html');
       mkdirSync(dirname(outputPath), { recursive: true });
       writeFileSync(outputPath, html);
