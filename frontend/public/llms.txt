@@ -41,6 +41,13 @@ IBM Awareness is an independent resource for people living with Inclusion Body M
 - [Travelling with IBM Equipment](https://ibm-awareness.org/blog/travelling-with-ibm-equipment) — How to pack and fly with a patient lift
 - [Bidets for IBM Patients](https://ibm-awareness.org/blog/bidets-for-ibm-patients) — Why every IBM patient should own one, with product picks
 - [Disability Benefits](https://ibm-awareness.org/blog/disability-benefits-ibm) — How to apply for SSDI with IBM
+- [New Trial Tests a JAK-Inhibitor Drug](https://ibm-awareness.org/blog/ruxolitinib-phase2-ibm-trial) — Phase 2b trial in France testing ruxolitinib, which targets the immune signal driving IBM inflammation (August 2026)
+- [A Diabetes Drug Targeted IBM's Muscle Energy](https://ibm-awareness.org/blog/pioglitazone-mitochondria-ibm-trial) — Pioglitazone trial shifted IBM muscle metabolism toward healthier energy production (August 2026)
+- [A New Patient-Built Outcome Measure](https://ibm-awareness.org/blog/ibm-health-index-outcome-measure) — The IBM-HI questionnaire, built with 569 patients, could change how IBM trials measure success (August 2026)
+- [Why IBM Muscles Struggle to Make Energy](https://ibm-awareness.org/blog/mitochondria-energy-mayo-brain-study) — Mayo Clinic study finds widespread mitochondrial damage, helping explain profound fatigue (August 2026)
+- [IL-6 Inflammation Pathway in IBM](https://ibm-awareness.org/blog/il6-jak-stat-ibm-inflammation-study) — Study links overactive IL-6/JAK/STAT3 signaling in IBM muscle to a pathway trials already target (August 2026)
+- [New Australian IBM Pilot Trial](https://ibm-awareness.org/blog/australian-pilot-trial-ibm-biomarkers) — Snow Centre, WEHI, and Royal Melbourne Hospital launch a pilot trial focused on early biomarkers (August 2026)
+- [How Common Is IBM?](https://ibm-awareness.org/blog/ibm-incidence-demographics-english-study) — Large study reveals new incidence rates and demographic differences (July 2026)
 
 ### Resources
 - [Resources](https://ibm-awareness.org/resources) — Links to TMA, Cure IBM, clinical trials, and specialist directories

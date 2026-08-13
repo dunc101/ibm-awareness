@@ -2,7 +2,7 @@
 
 > Comprehensive patient and caregiver guide to Inclusion Body Myositis (IBM).
 > Source: https://ibm-awareness.org
-> Last updated: 2026-07-23
+> Last updated: 2026-08-13
 
 ---
 
@@ -332,7 +332,28 @@ If denied (about 60% of initial applications are), appeal immediately. Many deni
 
 ---
 
-## Blog: Latest Research (July 2026)
+## Blog: Latest Research
+
+### New Trial Tests a JAK-Inhibitor Drug That Targets the Immune Signal Driving IBM Inflammation
+A phase 2b randomized, placebo-controlled trial sponsored by Assistance Publique–Hôpitaux de Paris is recruiting about 80 adults with IBM across 21 French hospital centers. Participants receive either ruxolitinib (15 mg twice a day) or placebo for one year. Ruxolitinib is a JAK1/JAK2 inhibitor — it blocks the JAK/STAT pathway through which interferon-gamma keeps muscle-damaging immune cells switched on. The main outcome is the six-minute walk test, with muscle strength, functional scales, breathing tests, and muscle MRI as secondary measures. This is the first large controlled trial of this drug in IBM. Full details: ClinicalTrials.gov NCT06536166. Recruiting in France only at this time.
+
+### A Diabetes Drug Targeted IBM's Failing Muscle Energy in a New Clinical Trial
+A phase 1 trial led by Dr. Brian Adler at Johns Hopkins (published March 2026 in Nature Communications, doi: 10.1038/s41467-026-70262-0) tested pioglitazone, a drug approved for type 2 diabetes that boosts mitochondrial function, in 16 people with IBM. After a 16-week observation period, participants took the drug for 32 weeks. Muscle's metabolic profile shifted back toward a healthier pattern with increases in oxidative phosphorylation. Clinical measures did not clearly change overall, but the subset whose muscle metabolism improved most showed slower decline on the IBM-FRS and timed up-and-go test. The authors call this preliminary. Pioglitazone is not a recommended IBM treatment, and one participant had a heart-failure exacerbation.
+
+### A New Patient-Built Questionnaire Could Change How IBM Trials Measure Success
+Researchers at the University of Rochester published the IBM-HI (Inclusion Body Myositis-Health Index) in the Journal of Clinical Neuromuscular Disease (2026 Jun 1;27(4):124-139, doi: 10.1097/CND.0000000000000564). Built from surveys of 569 people with IBM, the 97-item questionnaire covers 13 areas of life — mobility, fatigue, pain, swallowing, speech, and emotional well-being — and takes about 11 minutes to complete. It reliably distinguishes between groups expected to differ in disease burden and was designed to meet FDA standards for regulatory claims. It is already used in INSPIRE-IBM, an NIH-funded observational study.
+
+### Why IBM Muscles Struggle to Make Energy: New Mayo Clinic Study Finds Widespread Mitochondrial Damage
+A Mayo Clinic study published August 2, 2026 in Brain (doi: 10.1093/brain/awag269, PMID: 42542327) compared muscle tissue from 67 people with IBM and 45 healthy controls. IBM muscle produced substantially less energy, remaining mitochondria were less efficient, mitochondrial DNA was reduced, energy-chain proteins were depleted, and the recycling system (mitophagy) that clears damaged mitochondria was weakened. A key energy-chain complex (Complex I) was reduced mainly in women, and in women alone energy dysfunction tracked with disease duration and severity — an early, hypothesis-generating finding. This is a biology study, not a treatment trial.
+
+### New Study Links Overactive IL-6 Inflammation in IBM Muscle to a Pathway Trials Are Already Targeting
+Researchers at the University Medical Centre Ljubljana (published July 21, 2026 in Arthritis Research & Therapy, doi: 10.1186/s13075-026-03867-x) found clear enrichment of IL-6/JAK/STAT3 signaling in muscle tissue across all inflammatory myopathy subtypes including IBM. In blood samples from 51 patients, IL-6 signaling activity was markedly higher than controls even when IL-6 levels looked similar, and natural neutralizing antibodies to IL-6 were lower. Higher signaling showed a trend toward weaker muscle strength in newly diagnosed patients.
+
+### New Australian Collaboration Launches an IBM Pilot Trial — and a Way to Spot Progress Far Earlier
+The Snow Centre for Immune Health, WEHI, and the Royal Melbourne Hospital, led by Dr. Jessica Day, launched a pilot clinical trial targeting immune pathways believed to drive IBM. The broader goal is to identify biomarkers that reveal whether a therapy is working much earlier than slow-changing strength and mobility measures allow — potentially speeding development of the first effective IBM treatment. Specific therapy, design, and eligibility details have not yet been released; updates will be shared via Myositis Australia and the Snow Centre.
+
+### How Common Is IBM? Large Study Reveals New Incidence Rates and Demographic Differences
+A population-based study from King's College London and Pfizer (published July 15, 2026 in RMD Open, doi: 10.1136/rmdopen-2026-006966, PMID: 42457214) analyzed over 4,000 inflammatory myopathy cases in England, 2002-2021. IBM incidence was 0.50 per 100,000 person-years (about 1 in 200,000 per year), with point prevalence of about 1 in 20,000. IBM was significantly more common in men (females 27% lower incidence), the median age at diagnosis was 68.6 years, and IBM was rare before age 45. Incidence did not differ by ethnicity but was lower in deprived areas, which the authors attribute to diagnostic delays and barriers to care.
 
 ### New IBM Research Model Links Muscle Aging to Disease
 Dr. Thomas Lloyd and his team at Baylor College of Medicine, funded by The Myositis Association, have created a patient-derived muscle cell model that closely mirrors what happens inside the bodies of people with IBM.
@@ -374,6 +395,8 @@ There is no FDA-approved treatment that stops or reverses IBM. Current managemen
 - **Methotrexate, Azathioprine, Mycophenolate** — Immunosuppressive drugs effective for other conditions but not demonstrated to benefit IBM.
 
 ### Active Clinical Trials
+- **Ruxolitinib (JAK inhibitor)** — Phase 2b trial in France (NCT06536166) testing a drug that blocks the JAK/STAT pathway driving IBM inflammation
+- **Pioglitazone** — Small phase 1 trial showed the diabetes drug can shift IBM muscle metabolism; larger controlled trials needed
 - **Rapamycin (Sirolimus)** — mTOR inhibitor being studied for reducing protein aggregation
 - **BCG Vaccine** — Yale clinical trial examining immune-modulating properties
 - **CAR T-Cell Therapy** — RESET-Myositis trial showed mixed results; IBM-specific trials needed
