@@ -294,6 +294,7 @@ h1, h2, h3, h4 {
 /* ── Main Content ── */
 .main-content {
   flex: 1;
+  min-width: 0;
   margin-left: var(--sidebar-width);
   padding: 36px 44px 60px;
   max-width: 920px;
