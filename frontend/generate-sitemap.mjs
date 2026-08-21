@@ -20,6 +20,7 @@ const blogPosts = slugMatches.map((match, i) => ({
 const staticPages = [
   { path: '/', priority: '1.0', changefreq: 'weekly' },
   { path: '/types', priority: '0.9', changefreq: 'monthly' },
+  { path: '/symptoms', priority: '0.9', changefreq: 'monthly' },
   { path: '/stages', priority: '0.9', changefreq: 'monthly' },
   { path: '/tips/early', priority: '0.8', changefreq: 'monthly' },
   { path: '/tips/middle', priority: '0.8', changefreq: 'monthly' },

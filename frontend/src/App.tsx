@@ -4,6 +4,7 @@ import './App.css'
 import Layout from './components/Layout'
 import HomePage from './pages/HomePage'
 import TypesPage from './pages/TypesPage'
+import SymptomsPage from './pages/SymptomsPage'
 import StagesPage from './pages/StagesPage'
 import TipsEarlyPage from './pages/TipsEarlyPage'
 import TipsMiddlePage from './pages/TipsMiddlePage'
@@ -31,6 +32,7 @@ function App() {
           <Route element={<Layout />}>
             <Route path="/" element={<HomePage />} />
             <Route path="/types" element={<TypesPage />} />
+            <Route path="/symptoms" element={<SymptomsPage />} />
             <Route path="/stages" element={<StagesPage />} />
             <Route path="/tips" element={<TipsEarlyPage />} />
             <Route path="/tips/early" element={<TipsEarlyPage />} />

@@ -2,7 +2,7 @@
 
 > Comprehensive patient and caregiver guide to Inclusion Body Myositis (IBM).
 > Source: https://ibm-awareness.org
-> Last updated: 2026-08-13
+> Last updated: 2026-08-16
 
 ---
 
@@ -31,6 +31,59 @@ IBM is one of the idiopathic inflammatory myopathies (IIMs), a group of rare mus
 IBM targets specific muscle groups in a characteristic pattern. In the lower body, the quadriceps (particularly the rectus femoris) and tibialis anterior are typically affected first, leading to difficulty with stairs, walking, and frequent tripping from foot drop. In the upper body, the deep finger flexors and wrist flexors weaken early, making tasks like gripping objects, turning keys, and buttoning shirts increasingly difficult.
 
 As the disease progresses, swallowing muscles may also become involved, leading to dysphagia — difficulty with both solids and liquids. In advanced stages, respiratory muscles can weaken, potentially requiring ventilatory support.
+
+---
+
+## Symptoms & Causes of IBM
+
+Source: https://ibm-awareness.org/symptoms
+
+### Early Signs
+The most common first signs of inclusion body myositis, usually after age 50:
+- Falls and near-falls — the knee "gives way" on stairs or curbs because the quadriceps can no longer lock the leg straight
+- Trouble rising from low chairs, sofas, or the toilet without pushing off armrests
+- Losing grip — dropping mugs and keys, unable to open jars, bottles, or door handles
+- Fumbling with buttons, zippers, and coins
+- Stairs feeling unsafe going down before going up becomes hard
+- Difficulty getting off the floor — often one of the earliest warning signs
+- Symptoms usually start on one side more than the other (asymmetric onset)
+
+### The Characteristic Weakness Pattern
+IBM attacks a specific combination that distinguishes it from every other inflammatory muscle disease:
+- Quadriceps (front of thighs) — hallmark; causes knee buckling, falls, trouble rising and climbing
+- Finger flexors (grip) — hallmark; causes dropping objects, weak pinch, jar-opening failure
+- Hip flexors — often affected later; high-stepping walk
+- Swallowing muscles — involved in up to two-thirds of patients over time
+- Shoulders — only mildly and late (unlike polymyositis)
+- Eyes, face, sensation — NOT affected; vision, facial expression, and feeling stay normal
+
+Most myositis types spare the hands entirely. Quadriceps-plus-finger-flexor weakness over age 50, especially asymmetric, puts IBM at the top of the differential diagnosis.
+
+### Swallowing Difficulties (Dysphagia)
+Between one-third and two-thirds of people with IBM develop swallowing problems, and dysphagia is occasionally the first symptom. Warning signs: coughing or throat-clearing during meals, food or pills sticking in the throat, needing multiple swallows, unexplained weight loss, recurrent chest infections. Aspiration can lead to pneumonia — one of the most serious complications. A speech-language pathologist can assess swallowing and teach safer techniques.
+
+### What Causes IBM?
+Research points to a dual process:
+1. Autoimmune attack — CD8+ T cells invade healthy muscle fibers. About two-thirds of patients carry the HLA 8.1 ancestral haplotype (autoimmune susceptibility), 70-80% test positive for the anti-cN1A (anti-NT5C1A) antibody, and roughly one in five has another autoimmune condition (thyroid disease, Sjögren's, rheumatoid arthritis).
+2. Degenerative protein buildup — amyloid-beta and TDP-43 accumulate inside damaged fibers (the same proteins implicated in Alzheimer's and ALS), forming rimmed vacuoles and inclusion bodies. Mitochondrial abnormalities are common.
+
+This dual nature explains treatment resistance: immunosuppression addresses only half the problem.
+
+What IBM is NOT caused by: it is not contagious, not caused by injury or overuse, and not directly inherited in the vast majority of cases. Rare hereditary look-alikes (GNE myopathy) are separate diseases.
+
+### Risk Factors
+- Age over 50 — by far the strongest risk factor; rare below 40
+- Male sex — about twice as often as women
+- White populations — reported more frequently, possibly partly a diagnostic-access artifact
+- Other autoimmune disease — present in roughly one in five patients
+
+### How IBM Differs From Look-Alike Conditions
+- Polymyositis: affects shoulders/hips symmetrically, spares finger grip, responds to steroids
+- ALS: twitching, cramps, bulbar symptoms early; weakness not limited to thighs and fingers
+- Sarcopenia: generalized symmetric loss without the selective quadriceps/finger-flexor pattern
+- Cervical spinal stenosis: hand clumsiness with neck pain; EMG and MRI distinguish it
+
+Diagnosis combines clinical exam, mildly elevated CK, EMG, anti-cN1A antibody test, MRI, and often muscle biopsy.
 
 ---
 

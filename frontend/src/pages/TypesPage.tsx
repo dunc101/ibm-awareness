@@ -206,7 +206,7 @@ export default function TypesPage() {
 
         <div className="info-box info">
           <strong>Related pages</strong>
-          <a href="/stages">Learn about disease stages</a> · <a href="/tips/early">Early stage tips</a> · <a href="/resources">Find a specialist</a>
+          <a href="/symptoms">Symptoms &amp; causes</a> · <a href="/stages">Learn about disease stages</a> · <a href="/tips/early">Early stage tips</a> · <a href="/resources">Find a specialist</a>
         </div>
       </div>
 

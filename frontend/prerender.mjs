@@ -12,6 +12,7 @@ const PORT = 4174;
 const routes = [
   '/',
   '/types',
+  '/symptoms',
   '/stages',
   '/tips/early',
   '/tips/middle',

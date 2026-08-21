@@ -11,6 +11,7 @@ const sections = [
     title: 'About IBM',
     items: [
       { to: '/', label: 'Overview' },
+      { to: '/symptoms', label: 'Symptoms & Causes' },
       { to: '/types', label: 'Types of IBM' },
       { to: '/stages', label: 'Disease Stages' },
       { to: '/treatment', label: 'Treatment' },

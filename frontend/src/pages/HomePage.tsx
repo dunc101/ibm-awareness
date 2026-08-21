@@ -75,6 +75,7 @@ export default function HomePage() {
           Here's where to start:
         </p>
         <ul>
+          <li><a href="/symptoms">Recognize the symptoms</a> — first signs, weakness pattern, swallowing, and causes</li>
           <li><a href="/types">Understand your type of IBM</a> — sporadic, familial, or hereditary</li>
           <li><a href="/stages">Learn about disease stages</a> — what to expect and how to prepare</li>
           <li><a href="/treatment">Treatment options</a> — what works, what doesn't, and clinical trials</li>
