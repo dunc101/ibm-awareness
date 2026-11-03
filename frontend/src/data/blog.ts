@@ -12,7 +12,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'norad-pumilio-regulatory-axis-ibm-progression',
     title: 'The NORAD-Pumilio Axis: A Natural Brake That May Slow IBM Progression',
-    date: '2026-10-01',
+    date: '2026-11-03',
     category: 'Research',
     description: 'A new study shows that in IBM muscle, the long noncoding RNA NORAD and its binding partners Pumilio proteins ramp up as disease worsens — and in mouse models, more NORAD helps slow progression.',
     content: [
