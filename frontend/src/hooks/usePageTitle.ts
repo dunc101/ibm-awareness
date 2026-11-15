@@ -6,11 +6,11 @@ export function usePageTitle(title: string, description?: string, ogImage?: stri
     document.title = fullTitle
 
     // Update og:title
-    let ogTitle = document.querySelector('meta[property="og:title"]') as HTMLMetaElement
+    const ogTitle = document.querySelector('meta[property="og:title"]') as HTMLMetaElement
     if (ogTitle) ogTitle.content = fullTitle
 
     // Update twitter:title
-    let twTitle = document.querySelector('meta[name="twitter:title"]') as HTMLMetaElement
+    const twTitle = document.querySelector('meta[name="twitter:title"]') as HTMLMetaElement
     if (twTitle) twTitle.content = fullTitle
 
     // Update canonical URL
@@ -18,14 +18,14 @@ export function usePageTitle(title: string, description?: string, ogImage?: stri
     if (canonical) canonical.href = window.location.href
 
     // Update og:url
-    let ogUrl = document.querySelector('meta[property="og:url"]') as HTMLMetaElement
+    const ogUrl = document.querySelector('meta[property="og:url"]') as HTMLMetaElement
     if (ogUrl) ogUrl.content = window.location.href
 
     // Update og:image
     if (ogImage) {
-      let ogImg = document.querySelector('meta[property="og:image"]') as HTMLMetaElement
+      const ogImg = document.querySelector('meta[property="og:image"]') as HTMLMetaElement
       if (ogImg) ogImg.content = ogImage
-      let twImg = document.querySelector('meta[name="twitter:image"]') as HTMLMetaElement
+      const twImg = document.querySelector('meta[name="twitter:image"]') as HTMLMetaElement
       if (twImg) twImg.content = ogImage
     }
 
@@ -37,9 +37,9 @@ export function usePageTitle(title: string, description?: string, ogImage?: stri
         document.head.appendChild(meta)
       }
       meta.content = description
-      let ogMeta = document.querySelector('meta[property="og:description"]') as HTMLMetaElement
+      const ogMeta = document.querySelector('meta[property="og:description"]') as HTMLMetaElement
       if (ogMeta) ogMeta.content = description
-      let twMeta = document.querySelector('meta[name="twitter:description"]') as HTMLMetaElement
+      const twMeta = document.querySelector('meta[name="twitter:description"]') as HTMLMetaElement
       if (twMeta) twMeta.content = description
     }
   }, [title, description, ogImage])

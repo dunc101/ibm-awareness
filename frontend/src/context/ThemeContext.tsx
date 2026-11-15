@@ -1,11 +1,5 @@
-import { createContext, useContext, useState, useEffect } from 'react'
-
-type Theme = 'light' | 'dark'
-
-const ThemeContext = createContext<{
-  theme: Theme
-  toggle: () => void
-}>({ theme: 'light', toggle: () => {} })
+import { useState, useEffect } from 'react'
+import { ThemeContext, type Theme } from './theme'
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
   const [theme, setTheme] = useState<Theme>(() => {
@@ -27,5 +21,3 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     </ThemeContext.Provider>
   )
 }
-
-export const useTheme = () => useContext(ThemeContext)

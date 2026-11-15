@@ -32,6 +32,8 @@ IBM Awareness is an independent resource for people living with Inclusion Body M
 
 ### Blog
 - [Blog](https://ibm-awareness.org/blog) — Latest IBM research, product reviews, and patient stories
+- [CD40 in Inclusion Body Myositis: A New Target, Still Preclinical](https://ibm-awareness.org/blog/cd40-signaling-inclusion-body-myositis-acr-2026) — ACR 2026 preclinical work on CD40 signaling and an experimental siRNA; no human treatment data
+- [Mitochondrial DNA in Inclusion Body Myositis: What a New Review Shows](https://ibm-awareness.org/blog/mitochondrial-dna-inclusion-body-myositis-review-2026) — Review of mitochondrial-DNA findings in IBM and the limits of current evidence
 - [Gene Therapy in Hereditary IBM](https://ibm-awareness.org/blog/gene-therapy-hereditary-ibm-mouse-model) — AAV.hBAG3 gene therapy improves phenotype in VCP mouse model (July 2026)
 - [Muscle Ultrasound for IBM Diagnosis](https://ibm-awareness.org/blog/muscle-ultrasound-ibm-diagnosis) — Ultrasound reflects IBM muscle damage patterns, correlates with MRI (July 2026)
 - [At-Home Hand Exercises for IBM](https://ibm-awareness.org/blog/at-home-hand-exercise-pilot-study-ibm) — TheraPutty pilot study shows potential signals of benefit (July 2026)

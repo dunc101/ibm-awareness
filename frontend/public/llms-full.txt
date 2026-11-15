@@ -2,7 +2,7 @@
 
 > Comprehensive patient and caregiver guide to Inclusion Body Myositis (IBM).
 > Source: https://ibm-awareness.org
-> Last updated: 2026-08-16
+> Last updated: 2026-11-14
 
 ---
 
@@ -386,6 +386,12 @@ If denied (about 60% of initial applications are), appeal immediately. Many deni
 ---
 
 ## Blog: Latest Research
+
+### CD40 in Inclusion Body Myositis: A New Target, Still Preclinical
+At ACR Convergence 2026, researchers reported higher CD40/CD40L pathway activity in IBM muscle samples. A CD71-binding Centyrin carrying CD40 siRNA reduced CD40 expression in human macrophages and muscle cells in vitro and prevented inflammatory signal increases in a CD40-stimulated mouse model. The validation groups were small, and the approach has not been tested in people. ACR abstract 2916, presented November 10, 2026: https://ibm-awareness.org/blog/cd40-signaling-inclusion-body-myositis-acr-2026. Primary source: https://acrabstracts.org/abstract/exploring-the-role-of-cd40-cd40l-pathway-in-myositis-and-its-targeting-with-a-novel-centyrin-cd40-sirna-therapeutic/
+
+### Mitochondrial DNA in Inclusion Body Myositis: What a New Review Shows
+A November 2026 review summarizes reports of mitochondrial-DNA deletions and reduced copy number in IBM muscle, while emphasizing that these biopsy findings do not establish cause or progression. It discusses possible innate immune pathways but notes that much mechanistic evidence comes from other myositis subtypes and experimental models. https://ibm-awareness.org/blog/mitochondrial-dna-inclusion-body-myositis-review-2026. Source: Wang G, et al. Int J Mol Sci. 2026;27(21):9949. https://doi.org/10.3390/ijms27219949
 
 ### New Trial Tests a JAK-Inhibitor Drug That Targets the Immune Signal Driving IBM Inflammation
 A phase 2b randomized, placebo-controlled trial sponsored by Assistance Publique–Hôpitaux de Paris is recruiting about 80 adults with IBM across 21 French hospital centers. Participants receive either ruxolitinib (15 mg twice a day) or placebo for one year. Ruxolitinib is a JAK1/JAK2 inhibitor — it blocks the JAK/STAT pathway through which interferon-gamma keeps muscle-damaging immune cells switched on. The main outcome is the six-minute walk test, with muscle strength, functional scales, breathing tests, and muscle MRI as secondary measures. This is the first large controlled trial of this drug in IBM. Full details: ClinicalTrials.gov NCT06536166. Recruiting in France only at this time.
