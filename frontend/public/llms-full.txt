@@ -2,7 +2,7 @@
 
 > Comprehensive patient and caregiver guide to Inclusion Body Myositis (IBM).
 > Source: https://ibm-awareness.org
-> Last updated: 2026-11-14
+> Last updated: 2026-11-20
 
 ---
 
@@ -386,6 +386,9 @@ If denied (about 60% of initial applications are), appeal immediately. Many deni
 ---
 
 ## Blog: Latest Research
+
+### New Imaging Scan Detects Muscle Changes in Inclusion Body Myositis
+A November 18, 2026 proof-of-concept study in MedComm tested multispectral optoacoustic tomography (MSOT), a noninvasive light-and-ultrasound scan, in 10 people with IBM and 10 age- and sex-matched volunteers. MSOT fat signals were higher and collagen and hemoglobin signals lower in IBM; fat and collagen signals tracked with muscle strength, walking, and daily-function scores. The authors call it preliminary and not a diagnostic test or treatment. Small single-center sample, all with advanced IBM on IVIg, no disease control group, limited imaging depth. https://ibm-awareness.org/blog/msot-muscle-imaging-inclusion-body-myositis-2026. Source: Meyer S, et al. MedComm. 2026;7(12):e71152. doi: 10.1002/mco2.71152. https://pubmed.ncbi.nlm.nih.gov/43061330/
 
 ### CD40 in Inclusion Body Myositis: A New Target, Still Preclinical
 At ACR Convergence 2026, researchers reported higher CD40/CD40L pathway activity in IBM muscle samples. A CD71-binding Centyrin carrying CD40 siRNA reduced CD40 expression in human macrophages and muscle cells in vitro and prevented inflammatory signal increases in a CD40-stimulated mouse model. The validation groups were small, and the approach has not been tested in people. ACR abstract 2916, presented November 10, 2026: https://ibm-awareness.org/blog/cd40-signaling-inclusion-body-myositis-acr-2026. Primary source: https://acrabstracts.org/abstract/exploring-the-role-of-cd40-cd40l-pathway-in-myositis-and-its-targeting-with-a-novel-centyrin-cd40-sirna-therapeutic/

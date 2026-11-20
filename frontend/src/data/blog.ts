@@ -10,6 +10,32 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'msot-muscle-imaging-inclusion-body-myositis-2026',
+    title: 'New Imaging Scan Detects Muscle Changes in Inclusion Body Myositis',
+    date: '2026-11-20',
+    category: 'Research',
+    description: 'A light-and-ultrasound scan detected muscle fat and collagen changes in IBM that tracked with weakness and disability, but it is not yet a test or treatment.',
+    content: [
+      'A small study published November 18, 2026 found that a noninvasive imaging method called multispectral optoacoustic tomography (MSOT) can detect muscle changes linked to inclusion body myositis (IBM). The scan combines near-infrared light and ultrasound, without contrast dye or radiation.',
+      'What the Researchers Did',
+      'The team scanned arm and leg muscles in 10 people with IBM and 10 healthy volunteers of similar age and sex. MSOT measures signals from muscle fat, collagen, and hemoglobin, a blood protein. The researchers compared those signals with strength, walking, and daily-function scores.',
+      'What They Found',
+      'Muscle fat signals were higher in people with IBM, especially in the legs, while collagen signals were lower. Hemoglobin signals were also lower. Higher fat signals were linked to weaker muscles, slower walking, and more difficulty with daily activities; lower collagen signals showed a similar pattern. Lung function showed no link.',
+      'What This May Mean',
+      'The findings suggest MSOT could one day add an objective, bedside measure of muscle changes in IBM. Unlike MRI, the handheld scanner might reach the forearm muscles that are often affected but less studied. This could help track the disease or measure trial outcomes in the future.',
+      'What This Does Not Mean',
+      'This was a proof-of-concept study, not a test for diagnosing IBM or a treatment. It looked at one point in time, so it has not yet shown that the scan can track change over months or years. The researchers stress that much larger studies are needed before it could be used in routine care.',
+      'Important Limitations',
+      'The study was small and done at one center. All patients had advanced IBM, about five years since diagnosis, and were receiving or had received IVIg, so treatment effects cannot be ruled out. There was no comparison group with other muscle diseases, so it is unclear how specific the pattern is to IBM. The scan also has limited depth and can be affected by technical artifacts.',
+      'Funding and Disclosures',
+      'The work was funded by the European Union Horizon 2020 research program. One author reported a patent and advisory role with the company that makes the MSOT scanner; several authors disclosed payments from drug companies.',
+      'Source',
+      'Meyer S, Bruex H, Stobbe A, et al. "Multispectral Optoacoustic Tomography Noninvasively Reveals Ultrastructural Muscle Changes and Associates With Clinical Disability in Inclusion Body Myositis." MedComm. 2026;7(12):e71152. Published November 18, 2026. doi: 10.1002/mco2.71152. Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC13782843/',
+      'PubMed record: https://pubmed.ncbi.nlm.nih.gov/43061330/',
+    ],
+    tags: ['research', 'inclusion body myositis', 'MSOT', 'muscle imaging', 'biomarkers', 'optoacoustic tomography'],
+  },
+  {
     slug: 'cd40-signaling-inclusion-body-myositis-acr-2026',
     title: 'CD40 in Inclusion Body Myositis: A New Target, Still Preclinical',
     date: '2026-11-14',
