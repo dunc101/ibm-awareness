@@ -2,7 +2,7 @@
 
 > Comprehensive patient and caregiver guide to Inclusion Body Myositis (IBM).
 > Source: https://ibm-awareness.org
-> Last updated: 2026-11-20
+> Last updated: 2026-12-27
 
 ---
 
@@ -386,6 +386,21 @@ If denied (about 60% of initial applications are), appeal immediately. Many deni
 ---
 
 ## Blog: Latest Research
+
+### Do People With IBM Have More Amyloid in the Brain? A Small PET Scan Study
+A December 18, 2026 study in the Journal of Neuromuscular Diseases (UCL Queen Square) gave amyloid PET/CT brain scans to 20 people with IBM (mean age 67, 15 men, mean MMSE 29). One scan was positive, versus about four expected from published age- and sex-specific rates in the general population (95% CI 3.1 to 5.0). The authors conclude brain amyloid positivity in IBM is at least similar to the healthy population and call for larger studies. No matched control group; single time point. Funded by a Myositis UK grant. Source: Salam S, et al. doi: 10.1177/22143602261519953. https://pubmed.ncbi.nlm.nih.gov/43211163/ https://ibm-awareness.org/blog/brain-amyloid-pet-inclusion-body-myositis-2026
+
+### Why Balance Is Harder With IBM: A Study of Stepping Down and Landing
+A December 4, 2026 PLOS One study (University of Texas at Tyler) compared single-limb landing balance in six ambulatory people with IBM (mean age 67), twelve healthy older adults (71) and twelve young adults (21) under unexpected, expected and compliant-surface drops. People with IBM had reduced eccentric knee extensor work, diminished anterior-posterior braking, impaired ankle dorsiflexion control, more postural sway and reduced inter-joint coordination, with more proximal muscle dominance. The authors propose training of eccentric quadriceps function, distal braking and perturbation-based balance, but tested no intervention. Very small sample. Funded by Myositis Support & Understanding. Source: Jeon W, et al. doi: 10.1371/journal.pone.0364117. https://pubmed.ncbi.nlm.nih.gov/43138219/ https://ibm-awareness.org/blog/ibm-balance-landing-study-fall-risk-2026
+
+### Is Mitochondrial DNA Lower in IBM? A Systematic Review of Six Studies
+A December 4, 2026 Frontiers in Immunology systematic review (PRISMA, searches through September 29, 2026) included six articles comparing mitochondrial DNA (mtDNA) abundance in sporadic IBM with controls. All five skeletal-muscle studies reported lower mtDNA in IBM (significant in four). One blood mononuclear cell study found no difference; two cell-free mtDNA studies disagreed (no plasma difference, higher serum levels in IBM). The authors conclude reduced muscle mtDNA is a recurring feature of IBM but blood evidence does not support a biomarker, and call for larger standardized studies. Source: Cívico-Ortega J, et al. doi: 10.3389/fimmu.2026.2049406. https://pubmed.ncbi.nlm.nih.gov/43213993/ https://ibm-awareness.org/blog/mitochondrial-dna-ibm-systematic-review-2026
+
+### Johns Hopkins Is Recruiting for an IBM Swallowing and Imaging Study
+ClinicalTrials.gov record NCT07823101 (Johns Hopkins University; updated November 24, 2026; status recruiting; start November 13, 2026; about 30 participants; estimated completion December 2027) is an observational, single-visit study of neuromuscular ultrasound (thickness, area, echogenicity, tongue elastography) and MRI (muscle volume, area, fat) as markers of bulbar involvement and swallowing dysfunction in IBM, compared with other myopathies, ALS/PLS and healthy volunteers. No treatment is given and no results exist. Source: https://clinicaltrials.gov/study/NCT07823101 https://ibm-awareness.org/blog/johns-hopkins-ibm-swallowing-imaging-study-2026
+
+### Ulviprubart Phase 3 Trial for IBM Now Listed: What the Registry Record Shows
+ClinicalTrials.gov record NCT07993960 (first posted December 15, 2026) describes a Phase 3, randomized, double-blind, placebo-controlled trial of ulviprubart in IBM sponsored by Abcuro: an estimated 200 participants (100 ulviprubart 0.5 mg/kg injected under the skin, 100 placebo), primary outcome change in IBMFRS at week 48, estimated start December 2026 and primary completion August 2028, status not yet recruiting. Eligibility includes ENMC 2024 criteria with biopsy, less severe IBM by IBMFRS, and ability to rise from an armchair and walk 3 meters without a device (single cane allowed). The long-term extension study NCT06450886 (275 enrolled) is listed as terminated, reason: sponsor decision, unrelated to safety. A listing is not a result and ulviprubart is not an approved treatment. Source: https://clinicaltrials.gov/study/NCT07993960 https://ibm-awareness.org/blog/ulviprubart-phase3-trial-registered-ibm-2026
 
 ### New Imaging Scan Detects Muscle Changes in Inclusion Body Myositis
 A November 18, 2026 proof-of-concept study in MedComm tested multispectral optoacoustic tomography (MSOT), a noninvasive light-and-ultrasound scan, in 10 people with IBM and 10 age- and sex-matched volunteers. MSOT fat signals were higher and collagen and hemoglobin signals lower in IBM; fat and collagen signals tracked with muscle strength, walking, and daily-function scores. The authors call it preliminary and not a diagnostic test or treatment. Small single-center sample, all with advanced IBM on IVIg, no disease control group, limited imaging depth. https://ibm-awareness.org/blog/msot-muscle-imaging-inclusion-body-myositis-2026. Source: Meyer S, et al. MedComm. 2026;7(12):e71152. doi: 10.1002/mco2.71152. https://pubmed.ncbi.nlm.nih.gov/43061330/
