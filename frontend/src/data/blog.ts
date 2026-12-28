@@ -10,6 +10,31 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'ibm-balance-landing-study-fall-risk-2026',
+    title: 'Why Balance Is Harder With IBM: A Study of Stepping Down and Landing',
+    date: '2026-12-27',
+    category: 'Research',
+    description: 'A small PLOS One study of 6 people with IBM found weaker braking and poorer balance control when landing on one leg; it suggests training targets, not proven benefit.',
+    content: [
+      'People with inclusion body myositis (IBM) fall often, and weakness in the knee and ankle muscles is part of the reason. A small study published December 4, 2026 in PLOS One looked closely at how people with IBM control their bodies when they land on one leg after stepping down.',
+      'What the Researchers Did',
+      'Researchers at the University of Texas at Tyler compared three groups: six people with IBM who could walk without an assistive device (average age 67), twelve healthy older adults (average age 71), and twelve healthy young adults (average age 21). Each person did single-leg landings in three conditions: an unexpected drop, an expected drop, and a partly expected soft surface. The team recorded body movement, floor forces, and muscle activity.',
+      'What They Found',
+      'In all three conditions, the people with IBM showed less eccentric knee extensor work (the thigh muscles working to slow the body as the knee bends), weaker braking force, poorer control of the ankle lifting the foot, more body sway, and less coordination between joints.',
+      'Muscle activity also differed. In IBM, muscles around the hip and trunk did more of the work, and the lower-leg muscles switched on later and more weakly. Older adults fell in between, and young adults showed the most efficient control at the ankle and knee.',
+      'What This May Mean',
+      'The findings fit what is known about IBM: weakness in the thigh muscles that straighten the knee and in the muscles that lift the foot. The authors say training aimed at slowing the body with the thigh muscles, braking control, and balance under surprise could help reduce falls. That is their suggestion. This study tested no training program.',
+      'What This Does Not Mean',
+      'Only six people with IBM took part, and all could walk without a device, so the results may not apply to people with more advanced weakness. It was a laboratory test, so it shows how people moved, not whether any exercise lowers fall risk. Talk with your doctor or a physical therapist who knows IBM before changing how you exercise or move.',
+      'Funding and Disclosures',
+      'The paper reports support from MSU (Myositis Support & Understanding). The authors declare no competing interests.',
+      'Source',
+      'Jeon W, Dalby A, Hermanns M. "Neuromechanical deficits during single-limb support under perturbed descent conditions in inclusion body myositis, older adults, and young adults." PLOS One. 2026;21(12):e0364117. Published December 4, 2026. doi: 10.1371/journal.pone.0364117. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364117',
+      'PubMed record: https://pubmed.ncbi.nlm.nih.gov/43138219/',
+    ],
+    tags: ['research', 'inclusion body myositis', 'balance', 'fall risk', 'biomechanics', 'physical therapy'],
+  },
+  {
     slug: 'mitochondrial-dna-ibm-systematic-review-2026',
     title: 'Is Mitochondrial DNA Lower in IBM? A Systematic Review of Six Studies',
     date: '2026-12-27',

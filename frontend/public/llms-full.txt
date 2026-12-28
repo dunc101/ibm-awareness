@@ -387,6 +387,9 @@ If denied (about 60% of initial applications are), appeal immediately. Many deni
 
 ## Blog: Latest Research
 
+### Why Balance Is Harder With IBM: A Study of Stepping Down and Landing
+A December 4, 2026 PLOS One study (University of Texas at Tyler) compared single-limb landing balance in six ambulatory people with IBM (mean age 67), twelve healthy older adults (71) and twelve young adults (21) under unexpected, expected and compliant-surface drops. People with IBM had reduced eccentric knee extensor work, diminished anterior-posterior braking, impaired ankle dorsiflexion control, more postural sway and reduced inter-joint coordination, with more proximal muscle dominance. The authors propose training of eccentric quadriceps function, distal braking and perturbation-based balance, but tested no intervention. Very small sample. Funded by Myositis Support & Understanding. Source: Jeon W, et al. doi: 10.1371/journal.pone.0364117. https://pubmed.ncbi.nlm.nih.gov/43138219/ https://ibm-awareness.org/blog/ibm-balance-landing-study-fall-risk-2026
+
 ### Is Mitochondrial DNA Lower in IBM? A Systematic Review of Six Studies
 A December 4, 2026 Frontiers in Immunology systematic review (PRISMA, searches through September 29, 2026) included six articles comparing mitochondrial DNA (mtDNA) abundance in sporadic IBM with controls. All five skeletal-muscle studies reported lower mtDNA in IBM (significant in four). One blood mononuclear cell study found no difference; two cell-free mtDNA studies disagreed (no plasma difference, higher serum levels in IBM). The authors conclude reduced muscle mtDNA is a recurring feature of IBM but blood evidence does not support a biomarker, and call for larger standardized studies. Source: Cívico-Ortega J, et al. doi: 10.3389/fimmu.2026.2049406. https://pubmed.ncbi.nlm.nih.gov/43213993/ https://ibm-awareness.org/blog/mitochondrial-dna-ibm-systematic-review-2026
 
