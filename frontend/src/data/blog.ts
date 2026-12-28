@@ -10,6 +10,29 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'johns-hopkins-ibm-swallowing-imaging-study-2026',
+    title: 'Johns Hopkins Is Recruiting for an IBM Swallowing and Imaging Study',
+    date: '2026-12-27',
+    category: 'Research',
+    description: 'A Johns Hopkins observational study is recruiting people with IBM to test ultrasound and MRI as objective measures of swallowing-muscle changes; it is not a treatment trial.',
+    content: [
+      'Swallowing problems (dysphagia) are common in inclusion body myositis (IBM), but doctors have few objective ways to measure them. A Johns Hopkins University study, listed on ClinicalTrials.gov and updated November 24, 2026, is recruiting to test whether ultrasound and MRI can measure changes in the muscles used for swallowing and speech.',
+      'What the Study Is',
+      'The study (NCT07823101) is titled "Advancing Bulbar Assessment in Inclusion Body Myositis Through a Multimodal Imaging Approach." "Bulbar" refers to muscles of the mouth, tongue, and throat. The listing describes an observational study, so no drug or treatment is given. It plans about 30 participants. The record shows a start date of November 13, 2026 and an estimated end of December 2027.',
+      'What Participants Would Do',
+      'The record describes a one-time visit. Procedures may include a neurological assessment, swallowing questionnaires, tongue strength testing, neuromuscular ultrasound, and MRI. Researchers will compare people with IBM with people who have other myopathies, people with ALS or primary lateral sclerosis (PLS), and healthy volunteers.',
+      'What the Researchers Will Measure',
+      'The listed measures include bulbar muscle thickness, cross-sectional area, and echogenicity (brightness) on ultrasound; tongue muscle stiffness by ultrasound elastography; and muscle volume, cross-sectional area, and fat content on MRI. The stated goal is to find more sensitive and objective ways to assess swallowing-muscle changes.',
+      'Who Can Take Part',
+      'The listing requires a confirmed diagnosis of IBM, ALS, PLS, or another myopathy, or being a healthy control. Participants must be able to lie flat for 30 minutes or more without significant breathing difficulty. It excludes people with another condition known to affect swallowing muscles and anyone who has had a procedure for dysphagia, such as myotomy, dilatation, or Botox. The only listed site is The Johns Hopkins Hospital in the United States. Contact details and travel support are not in the record data we reviewed, so check the registry page.',
+      'What This Does Not Mean',
+      'This study will not treat swallowing problems, and it has no results yet. Whether these imaging methods work as measures will be known only after the data are analyzed. It is not a substitute for a swallowing evaluation: if you have trouble swallowing, talk with your doctor.',
+      'Source',
+      'ClinicalTrials.gov. "Advancing Bulbar Assessment in Inclusion Body Myositis Through a Multimodal Imaging Approach." NCT07823101. Sponsor: Johns Hopkins University. Last update posted November 24, 2026. https://clinicaltrials.gov/study/NCT07823101',
+    ],
+    tags: ['research', 'inclusion body myositis', 'clinical trial', 'dysphagia', 'swallowing', 'ultrasound', 'MRI', 'Johns Hopkins'],
+  },
+  {
     slug: 'ulviprubart-phase3-trial-registered-ibm-2026',
     title: 'Ulviprubart Phase 3 Trial for IBM Now Listed: What the Registry Record Shows',
     date: '2026-12-27',

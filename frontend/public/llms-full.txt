@@ -387,6 +387,9 @@ If denied (about 60% of initial applications are), appeal immediately. Many deni
 
 ## Blog: Latest Research
 
+### Johns Hopkins Is Recruiting for an IBM Swallowing and Imaging Study
+ClinicalTrials.gov record NCT07823101 (Johns Hopkins University; updated November 24, 2026; status recruiting; start November 13, 2026; about 30 participants; estimated completion December 2027) is an observational, single-visit study of neuromuscular ultrasound (thickness, area, echogenicity, tongue elastography) and MRI (muscle volume, area, fat) as markers of bulbar involvement and swallowing dysfunction in IBM, compared with other myopathies, ALS/PLS and healthy volunteers. No treatment is given and no results exist. Source: https://clinicaltrials.gov/study/NCT07823101 https://ibm-awareness.org/blog/johns-hopkins-ibm-swallowing-imaging-study-2026
+
 ### Ulviprubart Phase 3 Trial for IBM Now Listed: What the Registry Record Shows
 ClinicalTrials.gov record NCT07993960 (first posted December 15, 2026) describes a Phase 3, randomized, double-blind, placebo-controlled trial of ulviprubart in IBM sponsored by Abcuro: an estimated 200 participants (100 ulviprubart 0.5 mg/kg injected under the skin, 100 placebo), primary outcome change in IBMFRS at week 48, estimated start December 2026 and primary completion August 2028, status not yet recruiting. Eligibility includes ENMC 2024 criteria with biopsy, less severe IBM by IBMFRS, and ability to rise from an armchair and walk 3 meters without a device (single cane allowed). The long-term extension study NCT06450886 (275 enrolled) is listed as terminated, reason: sponsor decision, unrelated to safety. A listing is not a result and ulviprubart is not an approved treatment. Source: https://clinicaltrials.gov/study/NCT07993960 https://ibm-awareness.org/blog/ulviprubart-phase3-trial-registered-ibm-2026
 
