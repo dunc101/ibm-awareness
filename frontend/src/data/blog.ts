@@ -10,6 +10,32 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'brain-amyloid-pet-inclusion-body-myositis-2026',
+    title: 'Do People With IBM Have More Amyloid in the Brain? A Small PET Scan Study',
+    date: '2026-12-27',
+    category: 'Research',
+    description: 'A 20-person UK study found brain amyloid PET scans in IBM were not more often positive than expected for age and sex; larger studies are needed.',
+    content: [
+      'IBM muscle contains clumps of abnormal protein, including beta-amyloid, which is also found in the brains of people with Alzheimer\'s disease. A small UK study published December 18, 2026 asked whether people with inclusion body myositis (IBM) also have more amyloid in the brain. In 20 people, it did not find that.',
+      'What the Researchers Did',
+      'A team at UCL Queen Square Institute of Neurology recruited 20 people with IBM from an ongoing natural history study. Each had an amyloid PET/CT brain scan, which uses a radioactive tracer (florbetaben) to show amyloid deposits. Participants also took the Mini-Mental State Examination (MMSE), a quick memory and thinking screen.',
+      'The group averaged 67 years old (range 56 to 75), and 15 were men. The researchers did not scan a healthy comparison group. Instead, they estimated how many positive scans to expect using published amyloid PET rates by age and sex in the healthy population.',
+      'What They Found',
+      'One of the 20 people (a 72-year-old man) had a positive scan. Based on age and sex, about four positive scans would be expected (95% confidence interval 3.1 to 5.0). Average MMSE was 29 out of 30 (range 25 to 30).',
+      'The authors conclude that brain amyloid positivity in IBM appears at least similar to the healthy population, not higher. They say larger and more detailed studies are needed.',
+      'What This May Mean',
+      'IBM muscle and Alzheimer\'s disease brains share some protein deposits, which has raised questions about the brain in IBM. This study found no sign of extra brain amyloid in IBM. The authors note their earlier work found memory and executive function in IBM close to normal values. The result does not change how IBM is diagnosed or treated.',
+      'What This Does Not Mean',
+      'The study was small, looked at one point in time, and compared against expected rates from other published data rather than a matched control group. It measured amyloid only, not other brain changes, and it cannot say whether any one person is at higher or lower risk of memory problems. Anyone worried about memory should speak with their doctor.',
+      'Funding and Disclosures',
+      'The study was supported by a grant from Myositis UK, and Alliance Medical Limited provided the florbetaben tracer. Two authors are also supported by the NIHR UCL Hospitals Biomedical Research Centre. No other conflicts were declared.',
+      'Source',
+      'Salam S, Skorupinska I, Hanna MG, Rossor MN, Lilburn D, Fraioli F, Ridha BH, Machado PM. "Assessing in vivo brain amyloid deposition in inclusion body myositis using positron-emission tomography." Journal of Neuromuscular Diseases. Published online December 18, 2026. doi: 10.1177/22143602261519953. Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC13885965/',
+      'PubMed record: https://pubmed.ncbi.nlm.nih.gov/43211163/',
+    ],
+    tags: ['research', 'inclusion body myositis', 'amyloid', 'PET scan', 'Alzheimer\'s disease', 'cognition'],
+  },
+  {
     slug: 'ibm-balance-landing-study-fall-risk-2026',
     title: 'Why Balance Is Harder With IBM: A Study of Stepping Down and Landing',
     date: '2026-12-27',

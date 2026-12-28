@@ -387,6 +387,9 @@ If denied (about 60% of initial applications are), appeal immediately. Many deni
 
 ## Blog: Latest Research
 
+### Do People With IBM Have More Amyloid in the Brain? A Small PET Scan Study
+A December 18, 2026 study in the Journal of Neuromuscular Diseases (UCL Queen Square) gave amyloid PET/CT brain scans to 20 people with IBM (mean age 67, 15 men, mean MMSE 29). One scan was positive, versus about four expected from published age- and sex-specific rates in the general population (95% CI 3.1 to 5.0). The authors conclude brain amyloid positivity in IBM is at least similar to the healthy population and call for larger studies. No matched control group; single time point. Funded by a Myositis UK grant. Source: Salam S, et al. doi: 10.1177/22143602261519953. https://pubmed.ncbi.nlm.nih.gov/43211163/ https://ibm-awareness.org/blog/brain-amyloid-pet-inclusion-body-myositis-2026
+
 ### Why Balance Is Harder With IBM: A Study of Stepping Down and Landing
 A December 4, 2026 PLOS One study (University of Texas at Tyler) compared single-limb landing balance in six ambulatory people with IBM (mean age 67), twelve healthy older adults (71) and twelve young adults (21) under unexpected, expected and compliant-surface drops. People with IBM had reduced eccentric knee extensor work, diminished anterior-posterior braking, impaired ankle dorsiflexion control, more postural sway and reduced inter-joint coordination, with more proximal muscle dominance. The authors propose training of eccentric quadriceps function, distal braking and perturbation-based balance, but tested no intervention. Very small sample. Funded by Myositis Support & Understanding. Source: Jeon W, et al. doi: 10.1371/journal.pone.0364117. https://pubmed.ncbi.nlm.nih.gov/43138219/ https://ibm-awareness.org/blog/ibm-balance-landing-study-fall-risk-2026
 
