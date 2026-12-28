@@ -59,9 +59,25 @@ export default function HomePage() {
     })),
   }
 
+  const medicalPageSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'MedicalWebPage',
+    name: 'Inclusion Body Myositis (IBM) Awareness',
+    description: 'Comprehensive guide to Inclusion Body Myositis including types, stages, treatments, equipment, and resources.',
+    about: {
+      '@type': 'MedicalCondition',
+      name: 'Inclusion Body Myositis',
+      alternateName: 'IBM',
+      code: { '@type': 'MedicalCode', code: 'M60.8', codingSystem: 'ICD-10' },
+    },
+    audience: { '@type': 'PeopleAudience', audienceType: 'Patients and Caregivers' },
+    lastReviewed: '2026-06-21',
+    publisher: { '@type': 'Organization', name: 'IBM Awareness', url: 'https://ibm-awareness.org' },
+  }
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(medicalPageSchema) }} />
 
       <div className="page-header">
         <h1>Inclusion Body Myositis (IBM)</h1>

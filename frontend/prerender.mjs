@@ -117,6 +117,18 @@ async function prerenderRoutes() {
     }
   }
 
+  // True 404 page: Netlify serves /404.html with status 404 for unknown URLs.
+  try {
+    await page.goto(`http://localhost:${PORT}/page-not-found-404`, { waitUntil: 'domcontentloaded', timeout: 30000 });
+    await page.waitForSelector('#root:not(:empty)', { timeout: 15000 });
+    await page.waitForTimeout(150);
+    writeFileSync(join(distDir, '404.html'), (await page.content()).replaceAll(`http://localhost:${PORT}`, 'https://ibm-awareness.org'));
+    console.log('Prerendered: 404.html');
+  } catch (error) {
+    failed += 1;
+    console.error('Failed to prerender 404.html:', error.message);
+  }
+
   await browser.close();
   await new Promise((resolve) => server.close(resolve));
 
