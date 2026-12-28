@@ -23,6 +23,7 @@ import AdaptiveClothingPage from './pages/AdaptiveClothingPage'
 import HomeModsPage from './pages/HomeModsPage'
 import TreatmentPage from './pages/TreatmentPage'
 import ExercisesPage from './pages/ExercisesPage'
+import NotFoundPage from './pages/NotFoundPage'
 
 function App() {
   return (
@@ -52,6 +53,7 @@ function App() {
             <Route path="/home-modifications" element={<HomeModsPage />} />
             <Route path="/treatment" element={<TreatmentPage />} />
             <Route path="/exercises" element={<ExercisesPage />} />
+            <Route path="*" element={<NotFoundPage />} />
           </Route>
         </Routes>
       </BrowserRouter>
