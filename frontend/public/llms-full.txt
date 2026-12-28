@@ -2,7 +2,7 @@
 
 > Comprehensive patient and caregiver guide to Inclusion Body Myositis (IBM).
 > Source: https://ibm-awareness.org
-> Last updated: 2026-11-20
+> Last updated: 2026-12-27
 
 ---
 
@@ -386,6 +386,9 @@ If denied (about 60% of initial applications are), appeal immediately. Many deni
 ---
 
 ## Blog: Latest Research
+
+### Ulviprubart Phase 3 Trial for IBM Now Listed: What the Registry Record Shows
+ClinicalTrials.gov record NCT07993960 (first posted December 15, 2026) describes a Phase 3, randomized, double-blind, placebo-controlled trial of ulviprubart in IBM sponsored by Abcuro: an estimated 200 participants (100 ulviprubart 0.5 mg/kg injected under the skin, 100 placebo), primary outcome change in IBMFRS at week 48, estimated start December 2026 and primary completion August 2028, status not yet recruiting. Eligibility includes ENMC 2024 criteria with biopsy, less severe IBM by IBMFRS, and ability to rise from an armchair and walk 3 meters without a device (single cane allowed). The long-term extension study NCT06450886 (275 enrolled) is listed as terminated, reason: sponsor decision, unrelated to safety. A listing is not a result and ulviprubart is not an approved treatment. Source: https://clinicaltrials.gov/study/NCT07993960 https://ibm-awareness.org/blog/ulviprubart-phase3-trial-registered-ibm-2026
 
 ### New Imaging Scan Detects Muscle Changes in Inclusion Body Myositis
 A November 18, 2026 proof-of-concept study in MedComm tested multispectral optoacoustic tomography (MSOT), a noninvasive light-and-ultrasound scan, in 10 people with IBM and 10 age- and sex-matched volunteers. MSOT fat signals were higher and collagen and hemoglobin signals lower in IBM; fat and collagen signals tracked with muscle strength, walking, and daily-function scores. The authors call it preliminary and not a diagnostic test or treatment. Small single-center sample, all with advanced IBM on IVIg, no disease control group, limited imaging depth. https://ibm-awareness.org/blog/msot-muscle-imaging-inclusion-body-myositis-2026. Source: Meyer S, et al. MedComm. 2026;7(12):e71152. doi: 10.1002/mco2.71152. https://pubmed.ncbi.nlm.nih.gov/43061330/
