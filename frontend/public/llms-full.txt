@@ -387,6 +387,9 @@ If denied (about 60% of initial applications are), appeal immediately. Many deni
 
 ## Blog: Latest Research
 
+### Is Mitochondrial DNA Lower in IBM? A Systematic Review of Six Studies
+A December 4, 2026 Frontiers in Immunology systematic review (PRISMA, searches through September 29, 2026) included six articles comparing mitochondrial DNA (mtDNA) abundance in sporadic IBM with controls. All five skeletal-muscle studies reported lower mtDNA in IBM (significant in four). One blood mononuclear cell study found no difference; two cell-free mtDNA studies disagreed (no plasma difference, higher serum levels in IBM). The authors conclude reduced muscle mtDNA is a recurring feature of IBM but blood evidence does not support a biomarker, and call for larger standardized studies. Source: Cívico-Ortega J, et al. doi: 10.3389/fimmu.2026.2049406. https://pubmed.ncbi.nlm.nih.gov/43213993/ https://ibm-awareness.org/blog/mitochondrial-dna-ibm-systematic-review-2026
+
 ### Johns Hopkins Is Recruiting for an IBM Swallowing and Imaging Study
 ClinicalTrials.gov record NCT07823101 (Johns Hopkins University; updated November 24, 2026; status recruiting; start November 13, 2026; about 30 participants; estimated completion December 2027) is an observational, single-visit study of neuromuscular ultrasound (thickness, area, echogenicity, tongue elastography) and MRI (muscle volume, area, fat) as markers of bulbar involvement and swallowing dysfunction in IBM, compared with other myopathies, ALS/PLS and healthy volunteers. No treatment is given and no results exist. Source: https://clinicaltrials.gov/study/NCT07823101 https://ibm-awareness.org/blog/johns-hopkins-ibm-swallowing-imaging-study-2026
 

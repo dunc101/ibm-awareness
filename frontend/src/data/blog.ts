@@ -10,6 +10,31 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'mitochondrial-dna-ibm-systematic-review-2026',
+    title: 'Is Mitochondrial DNA Lower in IBM? A Systematic Review of Six Studies',
+    date: '2026-12-27',
+    category: 'Research',
+    description: 'A December 2026 systematic review found lower mitochondrial DNA in IBM muscle in all five muscle studies, but blood findings were mixed and no blood test is supported.',
+    content: [
+      'Mitochondria are the parts of cells that make energy, and IBM muscle often shows mitochondrial problems. A systematic review published December 4, 2026 in Frontiers in Immunology gathered the studies that measured mitochondrial DNA (mtDNA) in people with sporadic inclusion body myositis (IBM) and compared them with controls.',
+      'What the Researchers Did',
+      'A team from Hospital Universitario Virgen de la Victoria and IBIMA in Málaga, Spain, searched PubMed, Embase, Web of Science, and Scopus through September 29, 2026, following PRISMA systematic review guidelines. Six articles met their criteria. The team checked each for risk of bias and summarized the results by sample type.',
+      'What They Found',
+      'All five studies of skeletal muscle reported lower mtDNA in IBM than in controls, and the difference was statistically significant in four. The one study of blood immune cells (peripheral blood mononuclear cells) found no significant difference.',
+      'Two studies measured cell-free mtDNA, which circulates in the bloodstream. They disagreed: one found no difference in plasma, and the other found significantly higher levels in the serum of people with IBM.',
+      'What This May Mean',
+      'Lower mtDNA is a recurring feature of IBM muscle, which fits the energy problems seen in IBM muscle fibers. The review does not show whether the mtDNA changes cause IBM or result from it. Our earlier post on a November 2026 review covered how damaged mitochondrial DNA might connect to immune signaling. This review is different: it compares actual measurements across studies.',
+      'What This Does Not Mean',
+      'The authors say the blood evidence is limited and does not yet support circulating mtDNA as a biomarker. The review identifies no new diagnostic test or treatment. Only six studies were available, and the authors call for standardized, adequately powered studies.',
+      'Disclosures',
+      'The authors declare no commercial or financial relationships that could be a conflict of interest. The review was registered on the Open Science Framework.',
+      'Source',
+      'Cívico-Ortega J, Ávila-Royón D, Prado de la Sierra JC, et al. "Mitochondrial DNA quantity across biological compartments in sporadic inclusion body myositis: a systematic review." Frontiers in Immunology. 2026;17:2049406. Published December 4, 2026. doi: 10.3389/fimmu.2026.2049406. Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC13881837/',
+      'PubMed record: https://pubmed.ncbi.nlm.nih.gov/43213993/',
+    ],
+    tags: ['research', 'inclusion body myositis', 'mitochondrial DNA', 'mitochondria', 'systematic review', 'biomarkers'],
+  },
+  {
     slug: 'johns-hopkins-ibm-swallowing-imaging-study-2026',
     title: 'Johns Hopkins Is Recruiting for an IBM Swallowing and Imaging Study',
     date: '2026-12-27',
